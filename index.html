@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UVAII Venture Studio</title>
+<meta name="claude:search" content="Bilingual English and Arabic company website for UVAII Venture Studio, a Saudi studio for strategy, software and AI with offices in Dammam and Cairo. It shows the two founders, selected client work with real product screenshots, a list of past clients and projects, services, how projects start and contact details. Editorial, typography-led corporate site in white, black and orange, similar to a consultancy or product studio homepage.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a partner's letter to a CEO; every line is checkable, nothing decorative
+   IDEA a studio monograph: people first, then the work, then the record, like a printed capability book
+   PICTURE the two founders' portraits in the first screen; real NASSAQ product screens in the work section
+   COLOUR pure white, ink #0E1116, UVAII orange #E8661C only for action and key figures, grey #F4F4F2 bands; light only
+   TYPE Inter Tight 600 display, Inter text, IBM Plex Sans Arabic
+   LAYOUT laptop: statement left, portraits right, client names under; phone: statement, portraits side by side, then names */
+:root{color-scheme:light;--bg:#fff;--g:#F4F4F2;--ink:#0E1116;--ink2:#3C4048;--mut:#6E727A;--line:#E3E3E0;--or:#E8661C}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,"Segoe UI",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+[dir=rtl] body,[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3,[dir=rtl] .big,[dir=rtl] .btn,[dir=rtl] .names{font-family:"IBM Plex Sans Arabic",Inter,system-ui,sans-serif;letter-spacing:0}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-weight:600;letter-spacing:-.025em;margin:0;line-height:1.05}
+h1{font-size:clamp(42px,6vw,84px);letter-spacing:-.04em}h2{font-size:clamp(30px,3.6vw,48px)}h3{font-size:clamp(21px,1.8vw,26px);line-height:1.2}
+[dir=rtl] h1{line-height:1.25}[dir=rtl] h2{line-height:1.3}[dir=rtl] h3{line-height:1.4}
+p{margin:0}a{color:inherit}img{max-width:100%;display:block}
+.w{max-width:1280px;margin:0 auto}.band{padding:clamp(64px,8vw,128px) max(5vw,16px)}.grey{background:var(--g)}
+.lede{font-size:clamp(18px,1.5vw,21px);color:var(--ink2);max-width:600px;line-height:1.55}
+.meta{font-size:15px;color:var(--mut)}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 26px;border-radius:4px;font:600 16px Inter,sans-serif;text-decoration:none;transition:background .2s;white-space:nowrap}
+.bo{background:var(--ink);color:#fff}.bo:hover{background:var(--or)}
+.tl{font-weight:600;text-decoration:none;border-bottom:2px solid var(--or);padding-bottom:2px}.tl:hover{color:var(--or)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.hd{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,5vw,80px);align-items:start;margin-bottom:clamp(40px,5vw,72px)}.hd p{color:var(--ink2);max-width:620px;padding-top:8px}
+@media(max-width:860px){.hd{grid-template-columns:1fr;gap:14px}}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+.tn{max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:28px;height:68px;padding:0 max(5vw,16px)}
+.lg{display:flex;align-items:center;gap:8px;font:700 23px/1 "Inter Tight",sans-serif;letter-spacing:-.035em;text-decoration:none}
+.nv{display:flex;gap:26px;margin-inline-start:auto;font-size:15px}.nv a{text-decoration:none;color:var(--ink2)}.nv a:hover{color:var(--ink)}
+.lang{border:0;background:none;height:40px;padding:0 4px;font:500 15px Inter,"IBM Plex Sans Arabic",sans-serif;cursor:pointer;color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.top .bo{min-height:40px;padding:0 18px;font-size:14px}
+@media(max-width:940px){.nv{display:none}.lang{margin-inline-start:auto}}@media(max-width:460px){.top .bo{display:none}}
+.hero{padding-top:clamp(48px,6vw,96px);padding-bottom:clamp(48px,6vw,88px)}
+.hg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(28px,5vw,80px);align-items:end}
+.hero .meta{margin-bottom:28px}.hero h1{margin-bottom:28px}.ctas{display:flex;flex-wrap:wrap;gap:22px 28px;align-items:center;margin-top:36px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding-top:48px}
+.duo figure{margin:0}.duo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:2px;background:var(--g)}
+.duo figcaption{margin-top:12px;font-size:15px;line-height:1.4}.duo figcaption b{display:block;font-weight:600}.duo figcaption span{color:var(--mut);font-size:14px}
+.duo figure:nth-child(2){transform:translateY(-48px)}
+@media(max-width:900px){.hg{grid-template-columns:1fr}.duo{padding-top:0}.duo figure:nth-child(2){transform:none}}
+.names{border-top:1px solid var(--line);margin-top:clamp(40px,5vw,72px);padding-top:28px;display:flex;flex-wrap:wrap;gap:12px 40px;font:600 clamp(19px,1.7vw,24px) "Inter Tight",sans-serif;color:#8F9298;letter-spacing:-.01em}
+.names span:first-child{font:400 15px Inter,"IBM Plex Sans Arabic",sans-serif;color:var(--mut);width:100%;letter-spacing:0}
+.case{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,5vw,80px);padding:clamp(36px,4vw,56px) 0;border-top:1px solid #D9D9D5;align-items:start}
+.case:first-of-type{border-top:2px solid var(--ink)}
+.big{font:600 clamp(64px,8vw,120px)/.9 "Inter Tight",sans-serif;letter-spacing:-.05em}.big+small{display:block;margin-top:14px;color:var(--mut);font-size:15px;max-width:22ch}
+.cb .meta{margin-bottom:12px}.cb h3{margin-bottom:14px;max-width:26ch}.cb p{color:var(--ink2);max-width:62ch}
+.cb dl{display:flex;flex-wrap:wrap;gap:8px 36px;margin:22px 0 0;font-size:15px}.cb dt{color:var(--mut)}.cb dd{margin:2px 0 0;font-weight:500}
+.shots{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px;margin:8px 0 0}
+.shots img{width:100%;height:100%;object-fit:cover;object-position:right top;border:1px solid #D9D9D5;border-radius:2px;background:#fff}
+.shots figcaption{grid-column:1/-1;font-size:14px;color:var(--mut)}
+@media(max-width:860px){.case{grid-template-columns:1fr}.shots{grid-template-columns:1fr}}
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px)}
+.sv{border-top:2px solid var(--ink);padding-top:22px}.sv h3{margin-bottom:12px}.sv p{color:var(--ink2);margin-bottom:18px}
+.sv ul{margin:0;padding:0;list-style:none;font-size:16px}.sv li{padding:10px 0;border-top:1px solid var(--line)}
+.note{margin-top:36px;color:var(--mut);font-size:15px}
+@media(max-width:900px){.svc{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,88px)}
+.row{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;padding:22px 0;border-top:1px solid #D9D9D5}.row:first-of-type{border-top:2px solid var(--ink)}
+.row .n{font:600 26px/1.1 "Inter Tight",sans-serif;color:var(--or)}.row h3{font-size:21px;margin-bottom:6px}.row p{color:var(--ink2);font-size:16px}
+.row small{display:block;color:var(--mut);font-size:14px;margin-bottom:4px}
+@media(max-width:860px){.two{grid-template-columns:1fr}}
+.rec{border-top:2px solid var(--ink)}
+.rr{display:grid;grid-template-columns:minmax(0,3fr) 96px minmax(0,6fr);gap:24px;padding:15px 0;border-bottom:1px solid var(--line);align-items:baseline;font-size:16px}
+.rr b{font-weight:600}.rr .y{color:var(--mut);font-variant-numeric:tabular-nums;white-space:nowrap}.rr .d{color:var(--ink2)}.rr.nda b{color:var(--mut);font-weight:500}
+@media(max-width:700px){.rr{grid-template-columns:minmax(0,1fr) auto;gap:2px 14px}.rr .d{grid-column:1/-1}}
+.fd{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.fd article{border-top:2px solid var(--ink);padding-top:22px}.fd .rl{color:var(--mut);margin:6px 0 14px}.fd p{color:var(--ink2)}.fd .was{margin-top:14px;font-size:15px;color:var(--mut)}
+@media(max-width:860px){.fd{grid-template-columns:1fr}}
+.ct h2{font-size:clamp(36px,5vw,72px);letter-spacing:-.035em;max-width:16ch;margin-bottom:24px}
+.cg{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(32px,5vw,88px);align-items:end}
+.cl{border-top:2px solid var(--ink)}.cl div{padding:16px 0;border-bottom:1px solid var(--line)}.cl b{display:block;font-weight:600;font-size:15px;margin-bottom:2px}.cl span,.cl a{color:var(--ink2);text-decoration:none}.cl a:hover{color:var(--or)}
+@media(max-width:860px){.cg{grid-template-columns:1fr}}
+footer{padding:26px max(5vw,16px) 34px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}.fw{max-width:1280px;margin:0 auto;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}
+.ar-only{display:none}
+.win{background:#fff;border:1px solid #DADAD5;border-radius:8px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.03)}
+.win .bar{display:flex;align-items:center;gap:6px;height:34px;padding:0 14px;border-bottom:1px solid #E6E6E2;background:#FAFAF8;font-size:12px;color:var(--mut)}
+.win .bar i{width:9px;height:9px;border-radius:50%;background:#DCDCD7}.win .bar>span{margin-inline-start:12px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.win img{width:100%;height:auto}.win.sm .bar{height:24px;padding:0 10px}.win.sm .bar i{width:7px;height:7px}
+.win.sm img{aspect-ratio:16/9;object-fit:cover;object-position:right top}
+.shots3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:36px}
+.shots3 figure{margin:0}.shots3 figcaption{margin-top:10px;font-size:14px;color:var(--ink2);line-height:1.45}
+@media(max-width:860px){.shots3{grid-template-columns:1fr}}
+.proj{margin-top:clamp(72px,8vw,128px)}
+.phones{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,2vw,28px);background:#E4EEEE;border-radius:8px;padding:clamp(24px,4vw,64px) clamp(20px,5vw,88px)}
+.phones img{width:100%;height:auto!important;filter:drop-shadow(0 18px 30px rgba(14,17,22,.18))}
+.phones img:nth-child(even){transform:translateY(28px)}@media(max-width:700px){.phones{grid-template-columns:repeat(2,minmax(0,1fr))}.phones img:nth-child(even){transform:none}}
+.more{margin-top:clamp(56px,6vw,96px);border-top:2px solid var(--ink)}
+.mrow{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);padding:32px 0;border-bottom:1px solid #D9D9D5}
+.mb{font:600 clamp(56px,6vw,96px)/.9 "Inter Tight",sans-serif;letter-spacing:-.05em;color:var(--or)}
+.mrow h3{margin-bottom:8px}.mrow p{color:var(--ink2);max-width:62ch}.mrow .meta{margin:0 0 8px}.mrow small{display:block;margin-top:8px;color:var(--mut);font-size:14px}
+@media(max-width:700px){.mrow{grid-template-columns:1fr;gap:6px}}
+
+.hero h1{max-width:18ch;font-size:clamp(44px,7vw,104px)}.hero .lede{max-width:640px}
+.hgrid{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,13fr);gap:clamp(24px,4vw,64px);align-items:center}
+.hero h1{font-size:clamp(42px,5.4vw,84px)!important;max-width:14ch!important}
+.stage{position:relative;aspect-ratio:1.12/1}
+.stage .win{position:absolute;box-shadow:0 30px 60px -20px rgba(14,17,22,.28)}
+.stage .s1{right:0;top:4%;width:88%;animation:fl 9s ease-in-out infinite}
+.stage .s2{left:0;bottom:12%;width:66%;animation:fl 11s ease-in-out -3s infinite}
+.stage .s3{position:absolute;right:4%;bottom:0;width:24%;height:auto;border-radius:22px;filter:drop-shadow(0 24px 40px rgba(14,17,22,.3));animation:fl 8s ease-in-out -5s infinite}
+.stage .s2 img{aspect-ratio:16/8;object-fit:cover;object-position:right top}
+.ptag{position:absolute;right:4%;bottom:-30px;width:24%;text-align:center;font-size:12px;color:var(--mut)}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@media(prefers-reduced-motion:reduce){.stage *{animation:none!important}}
+@media(max-width:960px){.hgrid{grid-template-columns:1fr}.stage{margin-top:12px}}
+
+.logos{border-top:1px solid var(--line);margin-top:clamp(40px,5vw,72px);padding-top:26px}
+.logos p{color:var(--mut);font-size:15px;margin-bottom:18px}
+.lrow{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:26px 34px}
+.lrow img{height:40px;width:auto;filter:grayscale(1);opacity:.62;transition:filter .3s,opacity .3s}
+.lrow img:hover{filter:none;opacity:1}
+.lrow .lg-ey,.lrow .lg-giz,.lrow .lg-nissan,.lrow .lg-mrsool{height:44px}.lrow .lg-code{height:38px}.lrow .lg-hassanallam{height:42px}.lrow .lg-monshaat{height:46px}
+@media(max-width:700px){.lrow{justify-content:flex-start;gap:20px 26px}.lrow img{height:30px}}
+.flt{display:flex;gap:8px;margin-bottom:28px;flex-wrap:wrap}
+.flt button{font:500 15px Inter,"IBM Plex Sans Arabic",sans-serif;border:1px solid var(--line);background:#fff;color:var(--ink2);height:40px;padding:0 18px;border-radius:999px;cursor:pointer;transition:all .2s}
+.flt button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.cgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+@media(max-width:1000px){.cgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.cgrid{grid-template-columns:1fr}}
+.cc{width:100%;min-width:0;background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px;display:flex;flex-direction:column;gap:14px;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s,border-color .35s;animation:ci .5s both}
+.cc:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(14,17,22,.25);border-color:#D3D3CE}
+@keyframes ci{from{opacity:0;transform:translateY(12px)}}
+.cc .top2{display:flex;align-items:center;justify-content:space-between;height:52px}
+.cc .top2 img{max-height:46px;max-width:150px;width:auto;height:auto}
+.cc .yr{font-size:14px;color:var(--mut);font-variant-numeric:tabular-nums}
+.cc .ic{display:flex;align-items:center;gap:10px;margin-top:6px}
+.cc .ic span{width:38px;height:38px;border-radius:9px;display:grid;place-items:center;flex:none}
+.cc .ic em{font-style:normal;font-size:13px;font-weight:600;letter-spacing:.01em}
+.cc.s .ic span{background:#FDEBDD;color:#C24F0E}.cc.s .ic em{color:#C24F0E}
+.cc.w .ic span{background:#E3ECF7;color:#2B5591}.cc.w .ic em{color:#2B5591}
+.cc h3{font-size:19px;line-height:1.3}.cc p{color:var(--ink2);font-size:15.5px;line-height:1.55}
+.cc.more2{grid-column:1/-1;flex-direction:row;align-items:center;gap:clamp(18px,3vw,44px);background:var(--ink);color:#fff;border-color:var(--ink)}.cc.more2 h3{white-space:nowrap}.cc.more2 p{flex:1}@media(max-width:760px){.cc.more2{flex-direction:column;align-items:flex-start}.cc.more2 h3{white-space:normal}}.cc.more2 p{color:#C9CBD0}.cc.more2 .tl{color:#fff;white-space:nowrap}.big2{font:600 64px/.9 "Inter Tight",sans-serif;letter-spacing:-.05em}.big2 span{color:var(--or)}
+.cc .who{margin-top:auto;padding-top:14px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-bottom:clamp(48px,5vw,72px)}
+.nums div{background:#fff;border:1px solid var(--line);border-radius:10px;padding:26px}
+.nums b{display:block;font:600 clamp(48px,5vw,72px)/.9 "Inter Tight",sans-serif;letter-spacing:-.05em}.nums em{font-style:normal;color:var(--or)}
+.nums span{display:block;margin-top:12px;color:var(--ink2);font-size:15px}
+@media(max-width:860px){.nums{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tlw{overflow-x:auto;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px) 8px;scrollbar-width:thin}
+.tl2{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(150px,1fr);position:relative;min-width:max-content}
+@media(min-width:1200px){.tl2{min-width:0}}
+.tl2:before{content:"";position:absolute;left:0;right:0;top:46px;height:2px;background:linear-gradient(90deg,var(--line),var(--or))}
+[dir=rtl] .tl2:before{background:linear-gradient(-90deg,var(--line),var(--or))}
+.yr2{padding-inline-end:12px}.yr2 .y{font:600 26px "Inter Tight",sans-serif;letter-spacing:-.02em;height:36px}
+.yr2 .dot{width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--or);margin:3px 0 18px;position:relative;z-index:1}
+.yr2 ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.yr2 li{background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:14px;line-height:1.4;color:var(--ink2)}
+.yr2 li b{display:block;color:var(--ink);font-weight:600;font-size:14.5px;margin-bottom:2px}
+.yr2 li.nda b{color:var(--mut)}
+.yr2.hl .y{color:var(--or)}
+.who4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin-top:clamp(48px,5vw,72px)}
+.who4>div{border-top:2px solid var(--ink);padding-top:18px}.who4 .ico{display:inline-grid;place-items:center;width:44px;height:44px;border-radius:10px;background:#FDEBDD;color:#C24F0E;margin-bottom:14px}
+.who4 h3{font-size:19px;margin-bottom:6px}.who4 p{color:var(--ink2);font-size:15px}
+@media(max-width:860px){.who4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.sect{margin-top:clamp(40px,4vw,56px)}.sect p{color:var(--mut);font-size:15px;margin-bottom:14px}
+#sect{display:flex;flex-wrap:wrap;gap:10px}#sect span{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;background:#fff;border:1px solid var(--line);border-radius:999px;font-size:15px;color:var(--ink)}#sect svg{color:var(--or)}
+.bw{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,96px);align-items:center}
+.bw h2{margin:6px 0 18px}
+.mag{aspect-ratio:3/4;max-width:400px;width:100%;background:var(--or);color:#fff;border-radius:6px;padding:28px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 40px 60px -30px rgba(232,102,28,.6),inset -10px 0 0 rgba(0,0,0,.08);transform:rotate(-2.5deg);transition:transform .5s}
+.mag:hover{transform:rotate(0)}
+.mt{display:flex;justify-content:space-between;font:600 18px "Inter Tight",sans-serif;letter-spacing:-.02em}
+.mb2 b{display:block;font:700 clamp(84px,10vw,132px)/1 "IBM Plex Sans Arabic",sans-serif}
+.mb2 i{display:block;font:600 22px "Inter Tight",sans-serif;font-style:normal;letter-spacing:.3em;margin:10px 0 14px}
+.mb2 small{font-size:14px;opacity:.85}
+@media(max-width:860px){.bw{grid-template-columns:1fr}.mag{max-width:300px}}
+
+.sx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+@media(max-width:1000px){.sx{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.sx{grid-template-columns:1fr}}
+.sv2{position:relative;border:1px solid var(--line);border-radius:12px;padding:28px;background:#fff;overflow:hidden;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.sv2:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(14,17,22,.25)}
+[dir=rtl] .sv2 .no{right:auto;left:22px}.sv2 .no{position:absolute;right:22px;top:14px;font:600 64px/1 "Inter Tight",sans-serif;letter-spacing:-.05em;color:#F0F0EC}
+.sv2 .ic2{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:#FDEBDD;color:#C24F0E;margin-bottom:20px;position:relative}
+.sv2 h3{font-size:21px;margin-bottom:8px;position:relative}.sv2 p{color:var(--ink2);font-size:15.5px;margin-bottom:16px}
+.sv2 ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}.sv2 li{font-size:13.5px;color:var(--ink2);background:var(--g);border-radius:6px;padding:5px 10px}
+.sv2.dk{background:var(--ink);color:#fff;border-color:var(--ink)}.sv2.dk p{color:#C9CBD0}.sv2.dk li{background:#22262D;color:#DADCE0}.sv2.dk .no{color:#1C2027}.sv2.dk .ic2{background:var(--or);color:#fff}
+.vs{margin-top:clamp(72px,8vw,120px);background:var(--g);border-radius:16px;padding:clamp(28px,5vw,72px)}
+.vsh{max-width:760px;margin-bottom:clamp(32px,4vw,56px)}.vsh h2{margin:6px 0 16px}
+.flow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;position:relative}
+.flow:before{content:"";position:absolute;top:27px;left:5%;right:5%;height:2px;background:repeating-linear-gradient(90deg,var(--or) 0 8px,transparent 8px 14px)}
+.st{position:relative;text-align:center;padding:0 4px}
+.st .c{width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid var(--or);display:grid;place-items:center;margin:0 auto 14px;color:var(--or);position:relative;z-index:1;transition:transform .3s,background .3s,color .3s}
+.st:hover .c{transform:scale(1.08);background:var(--or);color:#fff}
+.st small{display:block;font-size:12.5px;color:var(--mut);font-variant-numeric:tabular-nums}.st h3{font-size:16.5px;margin:2px 0 6px;line-height:1.25}.st p{font-size:14px;color:var(--ink2);line-height:1.45;margin-bottom:10px}
+.st .dots{display:flex;justify-content:center;gap:5px}.st .dots i{width:22px;height:5px;border-radius:3px;background:#DCDCD7}
+.st .dots i.b.on{background:#0E1116}.st .dots i.t.on{background:#2B5591}.st .dots i.a.on{background:var(--or)}
+.lanes{display:flex;gap:22px;justify-content:center;margin-top:28px;font-size:14px;color:var(--ink2)}.lanes span{display:flex;align-items:center;gap:8px}.ln{width:22px;height:5px;border-radius:3px;display:inline-block}.ln.b{background:#0E1116}.ln.t{background:#2B5591}.ln.a{background:var(--or)}
+@media(max-width:900px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:28px}.flow:before{display:none}}
+.prow{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-top:1px solid var(--line);margin-top:clamp(56px,6vw,96px)}
+.prow a{display:flex;align-items:center;gap:12px;padding:22px 14px 0 0;text-decoration:none;color:var(--ink);font-weight:500;font-size:15px;line-height:1.3}
+.prow a span{width:42px;height:42px;flex:none;border-radius:10px;display:grid;place-items:center;background:#FDEBDD;color:#C24F0E;transition:background .25s,color .25s}
+.prow a:hover span{background:var(--or);color:#fff}
+@media(max-width:1000px){.prow{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:6px}}@media(max-width:560px){.prow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.steps3{display:grid;grid-template-columns:minmax(0,1fr) 40px minmax(0,1fr) 40px minmax(0,1fr);align-items:stretch}
+.sp,.md{background:#fff;border:1px solid var(--line);border-radius:14px;padding:28px;display:flex;flex-direction:column;transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+.sp:hover,.md:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(14,17,22,.25)}
+.sph,.mdh{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.spi{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:#FDEBDD;color:#C24F0E;flex:none}
+.spn{font:600 44px/1 "Inter Tight",sans-serif;letter-spacing:-.04em;color:#ECECE8}
+.sp h3,.md h3{font-size:21px;margin-bottom:8px}.sp p,.md p{color:var(--ink2);font-size:15.5px;margin-bottom:20px}
+.viz{margin-top:auto;border-top:1px dashed #DCDCD7;padding-top:18px}
+.arr{align-self:center;justify-self:center;width:24px;height:24px;border-top:2px solid var(--or);border-right:2px solid var(--or);transform:rotate(45deg)}
+[dir=rtl] .arr{transform:rotate(-135deg)}
+@media(max-width:960px){.steps3{grid-template-columns:1fr;gap:12px}.arr{transform:rotate(135deg)}[dir=rtl] .arr{transform:rotate(135deg)}}
+.chips3{display:flex;gap:8px;flex-wrap:wrap}.chips3 span{display:flex;align-items:center;gap:6px;background:var(--g);border-radius:8px;padding:7px 10px;font-size:13.5px}.chips3 i{color:var(--or);display:flex}.chips3 b{font-weight:500}
+.dec{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}.dec .go{background:var(--ink);color:#fff;border-radius:999px;padding:7px 16px}.dec .or2{color:var(--mut);font-weight:400}.dec .st2{border:1px solid #CFCFCA;border-radius:999px;padding:6px 15px;color:var(--ink2)}
+.spr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}.spr span{display:flex;flex-direction:column;gap:6px}.spr i{height:10px;border-radius:5px;background:#F6C6A6}.spr span:nth-child(2) i{background:#F0A373}.spr span:nth-child(3) i{background:#EC8443}.spr .lv i{background:var(--ink)}.spr em{font-style:normal;font-size:12px;color:var(--mut)}
+.credit{display:flex;align-items:center;gap:14px;margin-top:20px;background:#fff;border:1px solid #F3C9AC;border-radius:12px;padding:16px 20px}.credit span{width:40px;height:40px;border-radius:50%;background:var(--or);color:#fff;display:grid;place-items:center;flex:none}.credit p{font-size:15.5px;color:var(--ink)}
+.models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.6vw,22px)}
+@media(max-width:1100px){.models{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.models{grid-template-columns:1fr}}
+.mdh small{font-size:13px;font-weight:600;color:#C24F0E;text-align:end;max-width:60%;line-height:1.3}
+.ph{display:flex;gap:6px}.ph span{flex:1;height:44px;border-radius:8px;border:1px dashed #CFCFCA;display:grid;place-items:center;font-size:12.5px;color:var(--mut)}.ph span.on{background:var(--ink);border:0;color:#fff}.ph b{font-weight:500}
+.sq{display:flex;align-items:center;flex-wrap:wrap;gap:6px}.sq span{width:36px;height:36px;border-radius:50%;background:var(--g);border:2px solid #fff;display:grid;place-items:center;font-size:11px;font-weight:600;color:var(--ink2);margin-inline-end:-10px}.sq .lead{background:var(--or);color:#fff}.sq em{font-style:normal;font-size:13px;color:var(--mut);margin-inline-start:18px}
+.sf{display:flex;height:44px;border-radius:8px;overflow:hidden;font-size:12.5px;font-weight:600}.sf span{display:grid;place-items:center;padding:0 8px;text-align:center}.sf .fx{flex:40;background:var(--ink);color:#fff}.sf .sh{flex:60;line-height:1.2;background:repeating-linear-gradient(45deg,#FDEBDD 0 8px,#F9D7BE 8px 16px);color:#C24F0E}
+.vp{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:13px;font-weight:600}.vp span{background:#22262D;border-radius:8px;padding:8px 10px}.vp .pl{background:none;padding:0;color:var(--or);font-size:18px}.vp .co{background:var(--or);color:#fff}
+.md.dk2{background:var(--ink);border-color:var(--ink);color:#fff}.md.dk2 p{color:#C9CBD0}.md.dk2 .viz{border-color:#2C3038}.md.dk2 .spi{background:var(--or);color:#fff}.md.dk2 .mdh small{color:#F5B48A}
+
+.cth{max-width:760px;margin-bottom:clamp(32px,4vw,56px)}.cth h2{margin-bottom:18px}
+.ctg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
+@media(max-width:1000px){.ctg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.ctg{grid-template-columns:1fr}}
+.ctc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink);transition:transform .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
+a.ctc:hover{transform:translateY(-4px);box-shadow:0 24px 40px -24px rgba(14,17,22,.25)}
+.ctc .ci{margin-bottom:12px}.ctc small{font-size:13px;color:var(--mut)}.ctc b{font-size:18px;font-weight:600;line-height:1.3}.ctc em{font-style:normal;font-size:14px;color:var(--ink2);margin-top:auto;padding-top:10px}
+.ctc a{color:var(--ink);text-decoration:none;font-weight:500;font-size:15.5px}.ctc a:hover{color:var(--or)}.ctc a i{font-style:normal;color:var(--mut);font-size:13px;display:block;font-weight:400}
+[dir=rtl] .ctc a.ltr{text-align:right}.ctc.pri{background:var(--or);border-color:var(--or);color:#fff}.ctc.pri small,.ctc.pri em{color:#FFE4D2}.ctc.pri .ci{background:#fff;color:var(--or)}
+.ci{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:#FDEBDD;color:#C24F0E;flex:none}
+.offs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(12px,1.6vw,20px);margin-top:clamp(12px,1.6vw,20px)}
+@media(max-width:700px){.offs{grid-template-columns:1fr}}
+.off{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 24px;text-decoration:none;color:var(--ink)}
+.off small{display:block;font-size:13px;color:var(--mut);margin-bottom:4px}.off b{display:block;font-weight:500;font-size:16px;line-height:1.45}.off em{display:block;font-style:normal;font-size:14px;color:var(--or);margin-top:8px}
+.ann{display:inline-flex;align-items:center;gap:12px;max-width:100%;padding:6px 16px 6px 6px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;color:var(--ink2);font-size:14px;margin-bottom:26px;transition:border-color .25s,box-shadow .25s}
+[dir=rtl] .ann{padding:6px 6px 6px 16px}
+.ann:hover{border-color:#F3C9AC;box-shadow:0 10px 24px -16px rgba(232,102,28,.5)}
+.ann .nw{background:var(--or);color:#fff;font-weight:600;font-size:12.5px;border-radius:999px;padding:4px 10px;flex:none}
+.ann span:nth-child(2){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.ann b{color:var(--or);font-weight:600}[dir=rtl] .ann b{transform:scaleX(-1)}
+.hgrid{align-items:start!important}.hero{padding-top:clamp(36px,4vw,64px)!important}.stage{margin-top:8px}
+@media(max-width:560px){.ann span:nth-child(2){white-space:normal}}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line);margin-top:clamp(48px,6vw,88px)}
+.facts div{padding:22px 24px 0 0}.facts b{display:block;font:600 clamp(34px,3.6vw,52px)/1 "Inter Tight",sans-serif;letter-spacing:-.04em}.facts b em{font-style:normal;color:var(--or)}.facts b span{display:inline;font:inherit;color:inherit;margin:0}.facts div>span{display:block;margin-top:8px;color:var(--mut);font-size:15px;max-width:24ch}
+@media(max-width:760px){.facts{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}}
+.feat{display:block;text-decoration:none;color:inherit}
+.fig{position:relative;overflow:hidden;border-radius:4px;background:#E9E9E6}
+.fig img,.cov{transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.card:hover .fig img,.card:hover .cov{transform:scale(1.025)}
+.feat .fig{aspect-ratio:16/8}.feat .fig img{width:100%;height:100%;object-fit:cover}
+.cinfo{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(20px,4vw,64px);padding:24px 0 0}
+.cinfo h3{margin-bottom:10px}.cinfo p{color:var(--ink2);max-width:62ch}.cinfo .meta{margin:0 0 8px}
+.cinfo dl{display:flex;flex-wrap:wrap;gap:8px 36px;margin:18px 0 0;font-size:15px}.cinfo dt{color:var(--mut)}.cinfo dd{margin:2px 0 0;font-weight:500}
+@media(max-width:860px){.cinfo{grid-template-columns:1fr;gap:8px}}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:28px}
+.pair .fig img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:right top}
+.pair figcaption{grid-column:1/-1;font-size:14px;color:var(--mut)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);margin-top:clamp(56px,6vw,96px)}
+@media(max-width:900px){.trio{grid-template-columns:1fr}.trio .fig{aspect-ratio:4/3}.pair{grid-template-columns:1fr}}
+.trio .fig{aspect-ratio:4/5}
+.cov{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(22px,2.4vw,34px)}
+.cov small{font:500 14px Inter,"IBM Plex Sans Arabic",sans-serif;opacity:.75}
+.cv1{background:#0E1116;color:#fff}.cv1 .bigc{font:600 clamp(96px,11vw,170px)/.85 "Inter Tight",sans-serif;letter-spacing:-.06em;color:var(--or)}
+.cv1 .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:44px 44px}
+.cv2{background:#E9E9E6;color:var(--ink)}.cv2 ul{list-style:none;margin:0;padding:0;font:600 clamp(40px,4.4vw,64px)/1.02 "Inter Tight",sans-serif;letter-spacing:-.045em}.cv2 li{border-bottom:1px solid #CFCFCA;padding:8px 0}
+.cv3{background:var(--or);color:#fff}.cv3 .bigc{font:600 clamp(52px,5.6vw,84px)/.95 "Inter Tight",sans-serif;letter-spacing:-.045em}.cv3 .bigc i{font-style:normal;display:block;opacity:.6;font-size:.6em;margin:6px 0}
+[dir=rtl] .cov *{font-family:"IBM Plex Sans Arabic",Inter,sans-serif!important;letter-spacing:0!important}
+.card .meta{margin:20px 0 6px}.card h3{font-size:21px;margin-bottom:8px}.card p{color:var(--ink2);font-size:16px}
+.team{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,40px);align-items:start}
+.team figure{margin:0;display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:28px;align-content:start}.team figure>*:not(img){grid-column:2}.team img{grid-row:1/span 5;align-self:start;height:auto;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:4px;background:var(--g)}
+.team h3{margin:0 0 4px}.team .rl{color:var(--mut);margin-bottom:12px}.team p{color:var(--ink2)}.team .was{margin-top:12px;font-size:15px;color:var(--mut)}
+@media(max-width:900px){.team{grid-template-columns:1fr}}@media(max-width:480px){.team figure{grid-template-columns:120px minmax(0,1fr);column-gap:18px}}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.fig img,.cov{transition:none}}
+html[lang=ar] .ar-only{display:grid}[data-l]{display:none}html[lang=en] [data-l=en],html[lang=ar] [data-l=ar]{display:block}html[lang=en] .pair[data-l=en],html[lang=ar] .pair[data-l=ar]{display:grid}
+</style></head><body>
+
+<header class="top"><div class="tn">
+<a class="lg" href="#home" aria-label="UVAII home"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><path d="M3 4h7l5 9-5 9H3l5-9z" fill="#E8661C"/><path d="M13 4h7l3 5.4-4.6 8.3z" fill="#F7A15A"/></svg>uvaii</a>
+<nav class="nv"><a href="#work" data-t="n1">Work</a><a href="#clients" data-t="n6">Clients</a><a href="#services" data-t="n2">Services</a><a href="#approach" data-t="n3">Approach</a><a href="#record" data-t="n4">Record</a><a href="#bawadir" data-t="n7">Bawadir</a><a href="#contact" data-t="n5">Contact</a></nav>
+<button class="lang" id="lang" type="button">العربية</button>
+<a class="btn bo" href="https://calendar.app.google/ag5aUw5a8vAUa6hF8" data-t="cta">Book a call</a>
+</div></header>
+
+<section class="band hero" id="home"><div class="w">
+<div class="hgrid"><div>
+<a class="ann" href="#bawadir"><span class="nw" data-t="an1">New</span><span data-t="an2">Bawadir, our annual report, arrives early 2027</span><b aria-hidden="true">→</b></a>
+<p class="meta" data-t="hm">UVAII Venture Studio · Dammam and Cairo</p>
+<h1 data-t="h1">We turn ideas into companies.</h1>
+<p class="lede" data-t="hs">Strategy, software and AI under one roof. One team of consultants, engineers and investors working with family groups, listed companies, governments and funded startups across Saudi Arabia, the Gulf and Southeast Asia. More than 90 projects since 2014.</p>
+<div class="ctas"><a class="btn bo" href="https://calendar.app.google/ag5aUw5a8vAUa6hF8" data-t="b1">Talk to a founder</a><a class="tl" href="#work" data-t="b2">See selected work</a></div>
+</div>
+<div class="stage" aria-hidden="true">
+<div class="win s1"><div class="bar"><i></i><i></i><i></i><span>Smart Track</span></div><img src="img/fl-dash.jpg" alt="" width="1600" height="900"></div>
+<div class="win s2"><div class="bar"><i></i><i></i><i></i><span>NASSAQ</span></div><img src="img/nq-s-lead.jpg" alt="" width="1920" height="661"></div>
+<img class="s3" src="img/zy-picks.png" alt="" width="440" height="996">
+<span class="ptag">ZAYA</span>
+</div>
+</div>
+<nav class="prow" id="prow" aria-label="Our practices"></nav>
+<div class="logos"><p data-t="nm">A few of the clients we have worked with</p><div class="lrow"><img src="img/logo/nissan.png" alt="Nissan" class="lg-nissan"><img src="img/logo/ey.png" alt="EY" class="lg-ey"><img src="img/logo/totalenergies.png" alt="TotalEnergies" class="lg-totalenergies"><img src="img/logo/adidas.png" alt="Adidas" class="lg-adidas"><img src="img/logo/mrsool.png" alt="Mrsool" class="lg-mrsool"><img src="img/logo/monshaat.png" alt="Monsha'at" class="lg-monshaat"><img src="img/logo/code.png" alt="CODE" class="lg-code"><img src="img/logo/hassanallam.png" alt="Hassan Allam Holding" class="lg-hassanallam"><img src="img/logo/giz.png" alt="GIZ" class="lg-giz"></div></div>
+</div></section>
+
+<section class="band grey" id="work"><div class="w">
+<div class="hd"><h2 data-t="wh">Products we designed and built</h2><p data-t="wp">Three platforms our team took from idea to working product. They sit alongside more than 90 strategy and software projects, some of which are shown in the next section.</p></div>
+
+<article class="card feat rv">
+<div class="win"><div class="bar"><i></i><i></i><i></i><span>Smart Track · <span data-t="fl1">Operations dashboard</span></span></div><img src="img/fl-dash.jpg" alt="Smart Track operations dashboard" width="1600" height="900" loading="lazy"></div>
+<div class="cinfo"><div><p class="meta" data-t="k2m">Smart Track for a Saudi fleet operator · 2026 · Platform and AI model</p><h3 data-t="k2h">Predicting breakdowns before they happen</h3></div>
+<div><p data-t="k2p">A platform for drivers, maintenance teams and operations managers. Its model learns from each vehicle's replacement history to predict which part will fail next, so parts are changed on a schedule instead of at the roadside.</p>
+<dl><div><dt data-t="dl3">Model</dt><dd data-t="dl3v">Recognises 70+ vehicle parts</dd></div><div><dt data-t="dl2">Our work</dt><dd data-t="dl4v">Product design, web and mobile apps, AI model</dd></div></dl></div></div>
+<div class="shots3">
+<figure><div class="win sm"><div class="bar"><i></i><i></i><i></i></div><img src="img/fl-hero.jpg" alt="Smart Track web dashboard and driver app" width="1600" height="913" loading="lazy" style="object-position:center"></div><figcaption data-t="fl2">Web platform and driver app, designed together</figcaption></figure>
+<figure><div class="win sm"><div class="bar"><i></i><i></i><i></i></div><img src="img/fl-handover.jpg" alt="Smart Track vehicle handover checklist" width="1600" height="900" loading="lazy" style="object-position:center"></div><figcaption data-t="fl3">Vehicle handover: a checklist for every pickup and return</figcaption></figure>
+<figure><div class="win sm"><div class="bar"><i></i><i></i><i></i></div><img src="img/fl-login.jpg" alt="Smart Track sign-in screen" width="1600" height="900" loading="lazy" style="object-position:center"></div><figcaption data-t="fl4">Sign-in, in Arabic and English</figcaption></figure>
+</div>
+<p class="note" data-t="fln">Screens from the approved Smart Track designs. Names and figures are sample data; the client is not named.</p>
+</article>
+
+<article class="card feat rv proj">
+<div class="phones"><img src="img/zy-choose.png" alt="ZAYA: choose how to get your fit" width="440" height="996" loading="lazy"><img src="img/zy-photo.png" alt="ZAYA: take your front photo" width="440" height="996" loading="lazy"><img src="img/zy-measure.png" alt="ZAYA: your measurements" width="440" height="996" loading="lazy"><img src="img/zy-picks.png" alt="ZAYA: picks that fit" width="440" height="996" loading="lazy"></div>
+<div class="cinfo"><div><p class="meta" data-t="k5m">ZAYA · 2025 · Product design and mobile app</p><h3 data-t="k5h">The right clothing size from a photo</h3></div>
+<div><p data-t="k5p">A mobile app that takes body measurements from the phone camera and turns them into a size for each garment, so shoppers buy the right size the first time. It is live on the App Store and Google Play.</p>
+<dl><div><dt data-t="dl1">Users</dt><dd data-t="dl5v">Shoppers and fashion brands</dd></div><div><dt data-t="dl2">Our work</dt><dd data-t="dl6v">Business model, UX and UI design, mobile app</dd></div></dl></div></div>
+<p class="note" data-t="zyn">Screens from the ZAYA app: choosing how to measure, the body scan, the measurement result and the picks that fit.</p>
+</article>
+
+<article class="card feat rv proj">
+<div class="win"><div class="bar"><i></i><i></i><i></i><span>app.nassaq · <span data-t="sc1">Principal's leadership dashboard</span></span></div><img src="img/nq-s-lead.jpg" alt="NASSAQ principal dashboard" width="1920" height="661"></div>
+<div class="cinfo"><div><p class="meta" data-t="k1m">NASSAQ · 2025 · Brand, product design and build</p><h3 data-t="k1h">One Arabic system for running a Saudi school</h3></div>
+<div><p data-t="k1p">NASSAQ brings timetables, attendance, assignments, behaviour and results into one platform. The teacher sees the day, the principal sees the whole school, and an early-warning view flags students who need support.</p>
+<dl><div><dt data-t="dl1">Users</dt><dd data-t="dl1v">Teachers, principals, parents, students</dd></div><div><dt data-t="dl2">Our work</dt><dd data-t="dl2v">Brand identity, product design, engineering</dd></div></dl></div></div>
+<div class="shots3">
+<figure><div class="win sm"><div class="bar"><i></i><i></i><i></i></div><img src="img/nq-s-teacher.jpg" alt="NASSAQ teacher dashboard" width="1920" height="661" loading="lazy"></div><figcaption data-t="sc2">Teacher's day: periods, progress and the timetable</figcaption></figure>
+<figure><div class="win sm"><div class="bar"><i></i><i></i><i></i></div><img src="img/nq-s-schedule.jpg" alt="NASSAQ timetable generation result" width="1920" height="661" loading="lazy"></div><figcaption data-t="sc3">Automatic timetable: 759 periods placed, with the conflicts explained</figcaption></figure>
+<figure><div class="win sm"><div class="bar"><i></i><i></i><i></i></div><img src="img/nq-s-radar.jpg" alt="NASSAQ student risk radar" width="1366" height="479" loading="lazy"></div><figcaption data-t="sc4">Student risk radar and smart alerts</figcaption></figure>
+</div>
+<p class="note" data-t="scn">Real screens from the NASSAQ platform. The interface is Arabic-first; the names and figures come from its built-in demo school.</p>
+</article>
+</div></section>
+
+<section class="band" id="clients"><div class="w">
+<div class="hd"><h2 data-t="ch">Work for clients</h2><p data-t="cp">A selection of clients and what we did for each, from strategy to software. These are some of the more than 90 projects the team has delivered since 2014; many others are for clients who asked us not to name them.</p></div>
+<div class="flt" role="tablist"><button class="on" data-f="all" data-t="fa">All</button><button data-f="s" data-t="fs">Strategy</button><button data-f="w" data-t="fw">Software</button></div>
+<div class="cgrid" id="cgrid"></div>
+</div></section>
+<section class="band" id="services" style="border-top:1px solid var(--line)"><div class="w">
+<div class="hd"><h2 data-t="sh">What we do</h2><p data-t="sp">Six practices under one roof. Most companies buy strategy from one firm, software from another and AI from a third. We do all of it with the same team, so the plan is tested against what can actually be built.</p></div>
+<div class="sx" id="sx"></div>
+<div class="vs">
+<div class="vsh"><p class="meta" data-t="v0">The venture studio</p><h2 data-t="v1">From an idea to a running company</h2><p class="lede" data-t="v2">With founders and partners, we take an idea from the first question to a company with customers. Business, technology and AI move together at every step, and we can invest alongside you.</p></div>
+<div class="flow" id="flow"></div>
+<div class="lanes"><span><i class="ln b"></i><b data-t="l1">Business</b></span><span><i class="ln t"></i><b data-t="l2">Technology</b></span><span><i class="ln a"></i><b data-t="l3">AI</b></span></div>
+</div>
+</div></section>
+
+<section class="band grey" id="approach"><div class="w">
+<div class="hd"><h2 data-t="ah">How a project starts</h2><p data-t="ap">Most clients begin with a paid diagnostic at a fixed fee. You get a working prototype and a business case before you commit to a full build.</p></div>
+<div class="steps3">
+<article class="sp"><div class="sph"><span class="spi" data-i="check"></span><span class="spn ltr">01</span></div><h3 data-t="a1">Diagnostic</h3><p data-t="a1p">One question about your business, answered with interviews, your data and a working prototype.</p>
+<div class="viz chips3"><span><i data-i="users"></i><b data-t="dv1">Interviews</b></span><span><i data-i="chart"></i><b data-t="dv2">Your data</b></span><span><i data-i="code"></i><b data-t="dv3">Prototype</b></span></div></article>
+<div class="arr" aria-hidden="true"></div>
+<article class="sp"><div class="sph"><span class="spi" data-i="flag"></span><span class="spn ltr">02</span></div><h3 data-t="a2">Decision</h3><p data-t="a2p">You decide whether to build, with the prototype and the numbers in front of you. Timelines are set after our analysis.</p>
+<div class="viz dec"><span class="go" data-t="dgo">Build</span><span class="or2" data-t="dor">or</span><span class="st2" data-t="dst">Stop here</span></div></article>
+<div class="arr" aria-hidden="true"></div>
+<article class="sp"><div class="sph"><span class="spi" data-i="code"></span><span class="spn ltr">03</span></div><h3 data-t="a3">Build</h3><p data-t="a3p">We build in sprints with a demo at the end of each. If you sign within 60 days, the diagnostic fee is credited in full.</p>
+<div class="viz spr"><span><i></i><em data-t="ds">Sprint</em></span><span><i></i><em data-t="ds2">Sprint</em></span><span><i></i><em data-t="ds3">Sprint</em></span><span class="lv"><i></i><em data-t="dl">Live</em></span></div></article>
+</div>
+<div class="credit"><span data-i="coin"></span><p data-t="cr">Sign within 60 days of the diagnostic and its fee is credited in full against the build.</p></div>
+
+<div class="hd" style="margin-top:clamp(72px,8vw,120px)"><h2 data-t="mh">Ways to work with us</h2><p data-t="mp">We agree the model with you before work starts.</p></div>
+<div class="models">
+<article class="md"><div class="mdh"><span class="spi" data-i="brief"></span><small data-t="m1f">Corporates and family groups</small></div><h3 data-t="mm1">Fixed-price phases</h3><p data-t="m1p">Each phase has an agreed scope and fee. You approve the next one after the last is delivered.</p>
+<div class="viz ph"><span class="on"><b data-t="p1">Phase 1</b></span><span><b data-t="p2">Phase 2</b></span><span><b data-t="p3">Phase 3</b></span></div></article>
+<article class="md"><div class="mdh"><span class="spi" data-i="users"></span><small data-t="m2f">Funded startups</small></div><h3 data-t="mm2">Product squad</h3><p data-t="m2p">A product lead and senior engineers join your team and ship every two weeks while you hire.</p>
+<div class="viz sq"><span class="lead" data-t="q1">PL</span><span>EN</span><span>EN</span><span>EN</span><em data-t="q2">ships every 2 weeks</em></div></article>
+<article class="md"><div class="mdh"><span class="spi" data-i="trend"></span><small data-t="m3f">Results you can measure</small></div><h3 data-t="mm3">Success fee</h3><p data-t="m3p">A lower fixed fee plus a share of a result we agree how to measure before work starts.</p>
+<div class="viz sf"><span class="fx" data-t="sf1">Fixed fee</span><span class="sh" data-t="sf2">+ share of the result</span></div></article>
+<article class="md dk2"><div class="mdh"><span class="spi" data-i="coin"></span><small data-t="m4f">New ventures</small></div><h3 data-t="mm4">Venture partnership</h3><p data-t="m4p">We fund part of the technology and AI team in return for equity in the new company.</p>
+<div class="viz vp"><span data-t="vp1">You</span><span class="pl">+</span><span>UVAII</span><span class="pl">=</span><span class="co" data-t="vp2">New company</span></div></article>
+</div>
+</div></section>
+
+<section class="band grey" id="record"><div class="w">
+<div class="hd"><h2 data-t="rh">Twelve years of work</h2><p data-t="rp">More than 90 projects since 2014, for governments, multinationals, family groups and startups. Below are the milestones we can name; much of the rest was delivered under confidentiality agreements.</p></div>
+<div class="nums">
+<div><b class="ltr">90<em>+</em></b><span data-t="u1">projects delivered</span></div>
+<div><b class="ltr">12</b><span data-t="u2">years, since the first project in 2014</span></div>
+<div><b class="ltr">5</b><span data-t="u3">countries across the Middle East and Europe</span></div>
+<div><b class="ltr">10<em>+</em></b><span data-t="u4">sectors, from fintech to education</span></div>
+</div>
+<div class="tlw"><div class="tl2" id="tl2"></div></div>
+<div class="who4">
+<div><span class="ico" data-i="check"></span><h3 data-t="w1">Governments and public bodies</h3><p data-t="w1p">National programmes, regulators and public institutions.</p></div>
+<div><span class="ico" data-i="map"></span><h3 data-t="w2">Multinationals and listed companies</h3><p data-t="w2p">Nissan, EY, TotalEnergies, Adidas and construction groups.</p></div>
+<div><span class="ico" data-i="users"></span><h3 data-t="w3">Family groups</h3><p data-t="w3p">Gulf family businesses building new lines of business.</p></div>
+<div><span class="ico" data-i="rocket"></span><h3 data-t="w4">Funded startups</h3><p data-t="w4p">Delivery, fintech and AI companies, from first plan to product.</p></div>
+</div>
+<div class="sect"><p data-t="sct">Sectors we have worked in</p><div id="sect"></div></div>
+</div></section>
+
+<section class="band grey" id="about"><div class="w">
+<div class="hd"><h2 data-t="fh">Founders</h2><p data-t="fp">Dr. Ahmad Zalat and Dr. Mahmoud Sultan lead UVAII together. Both hold a DBA from the International Business School of Scandinavia, and one of them joins every first call.</p></div>
+<div class="team">
+<figure class="rv"><img src="img/zalat.jpg" alt="Dr. Ahmad Zalat" width="400" height="500"><h3 data-t="z1">Dr. Ahmad Zalat</h3><p class="rl" data-t="z2">Co-Founder and CEO</p><p data-t="z3">Ahmad leads client relationships and partnerships, and has advised Monsha'at and CODE on startup growth in Saudi Arabia.</p><p class="was" data-t="z4">Before UVAII: Nestlé, Adidas, El Araby Group</p></figure>
+<figure class="rv"><img src="img/mahmoud.jpg" alt="Dr. Mahmoud Sultan" width="400" height="500"><h3 data-t="m1">Dr. Mahmoud Sultan</h3><p class="rl" data-t="m2">Co-Founder and Chief Innovation Officer</p><p data-t="m3x">Mahmoud leads innovation, AI and new ventures. He is also co-founder and CEO of the robotics company Physical AI.</p><p class="was" data-t="m4x">Before UVAII: EY, Nissan Egypt, the United Nations, the Clinton Foundation</p></figure>
+</div>
+</div></section>
+
+<section class="band" id="bawadir"><div class="w bw">
+<div class="mag" aria-hidden="true"><div class="mt"><span>uvaii</span><span class="ltr">2027</span></div><div class="mb2"><b>بوادر</b><i>BAWADIR</i><small data-t="bw0">Annual report · Issue 01</small></div></div>
+<div><p class="meta" data-t="bw1">Coming in early 2027</p><h2 data-t="bw2">Bawadir, our annual report</h2><p class="lede" data-t="bw3">Bawadir (بوادر, "early signs") is UVAII's yearly report on business, technology and AI in Saudi Arabia, Egypt and the wider Middle East. It brings together what we see across our projects and the markets we work in.</p>
+<div class="ctas"><a class="btn bo" href="mailto:sultan@uvaiivs.com?cc=zalat@uvaiivs.com&subject=Bawadir%20first%20issue" data-t="bw4">Get the first issue</a></div></div>
+</div></section>
+<section class="band ct grey" id="contact"><div class="w">
+<div class="cth"><h2 data-t="kh">Tell us what you want to build or fix.</h2><p class="lede" data-t="kp">Thirty minutes with one of the founders. We will tell you honestly whether we are the right team and where you could start.</p></div>
+<div class="ctg">
+<a class="ctc pri" href="https://calendar.app.google/ag5aUw5a8vAUa6hF8"><span class="ci" data-i="cal"></span><small data-t="c_a">Book a call</small><b data-t="c_a2">30 minutes with a founder</b><em data-t="c_a3">Pick a time →</em></a>
+<a class="ctc" href="https://wa.me/201011196632?text=Hello%20UVAII"><span class="ci" data-i="chat"></span><small>WhatsApp</small><b data-t="c_w">Message us</b><em data-t="c_w2">Start a chat →</em></a>
+<div class="ctc"><span class="ci" data-i="mail"></span><small data-t="o3">Email</small><a class="ltr" href="mailto:sultan@uvaiivs.com">sultan@uvaiivs.com</a><a class="ltr" href="mailto:zalat@uvaiivs.com">zalat@uvaiivs.com</a></div>
+<div class="ctc"><span class="ci" data-i="phone"></span><small data-t="o4">Phone</small><a class="ltr" href="tel:+966568121227"><i data-t="kc1">Saudi Arabia</i> +966 56 812 1227</a><a class="ltr" href="tel:+201011196632"><i data-t="kc2">Egypt</i> +20 101 119 6632</a></div>
+</div>
+<div class="offs">
+<a class="off" href="https://www.google.com/maps/search/?api=1&query=King+Saud+Road+As+Safa+Dammam+34222" target="_blank" rel="noopener"><span class="ci" data-i="pin"></span><div><small data-t="o1">Dammam, headquarters</small><b data-t="o1p">Building 8353, King Saud Road, As Safa, Dammam 34222, Saudi Arabia</b><em data-t="omap">Open in Maps →</em></div></a>
+<div class="off"><span class="ci" data-i="pin"></span><div><small data-t="o2">Cairo, Egypt</small><b data-t="o2p">Engineering, design and AI team</b></div></div>
+</div>
+</div></section>
+
+<footer><div class="fw"><span data-t="ft">UVAIIVS Company, Saudi Arabia, CR 7054401216</span><span data-t="fc">© 2026 UVAII Venture Studio</span></div></footer>
+
+<script>
+{
+const AR={an1:"جديد",an2:"بوادر، تقريرنا السنوي، يصدر مطلع 2027",c_a:"احجزوا اتصالاً",c_a2:"30 دقيقة مع أحد المؤسسَين",c_a3:"اختاروا الموعد ←",c_w:"راسلونا",c_w2:"ابدأوا المحادثة ←",kc1:"السعودية",kc2:"مصر",omap:"افتحوا الخريطة ←",dv1:"المقابلات",dv2:"بياناتكم",dv3:"نموذج عملي",dgo:"نبني",dor:"أو",dst:"نتوقف هنا",ds:"دورة",ds2:"دورة",ds3:"دورة",dl:"الإطلاق",cr:"وقّعوا خلال 60 يوماً من التشخيص، وتُخصم رسومه كاملة من تكلفة البناء.",p1:"المرحلة 1",p2:"المرحلة 2",p3:"المرحلة 3",q1:"PL",q2:"إصدار كل أسبوعين",sf1:"رسوم ثابتة",sf2:"+ نسبة من النتيجة",vp1:"أنتم",vp2:"شركة جديدة",v0:"استوديو المشاريع",v1:"من الفكرة إلى شركة تعمل",v2:"مع المؤسسين والشركاء، نأخذ الفكرة من أول سؤال إلى شركة لها عملاء. تتحرك الأعمال والتقنية والذكاء الاصطناعي معاً في كل خطوة، ويمكننا الاستثمار معكم.",l1:"الأعمال",l2:"التقنية",l3:"الذكاء الاصطناعي",u1:"مشروعاً منجزاً",u2:"عاماً منذ أول مشروع في 2014",u3:"دول في الشرق الأوسط وأوروبا",u4:"قطاعات، من التقنية المالية إلى التعليم",w1:"حكومات وجهات عامة",w1p:"برامج وطنية وجهات تنظيمية ومؤسسات عامة.",w2:"شركات متعددة الجنسيات ومدرجة",w2p:"نيسان وEY وتوتال إنرجيز وأديداس ومجموعات إنشاءات.",w3:"مجموعات عائلية",w3p:"شركات عائلية خليجية تبني خطوط أعمال جديدة.",w4:"شركات ناشئة ممولة",w4p:"شركات توصيل وتقنية مالية وذكاء اصطناعي، من أول خطة إلى المنتج.",sct:"قطاعات عملنا فيها",bw0:"التقرير السنوي · العدد 01",bw1:"يصدر مطلع 2027",bw2:"بوادر، تقريرنا السنوي",bw3:"بوادر هو تقرير UVAII السنوي عن الأعمال والتقنية والذكاء الاصطناعي في السعودية ومصر والشرق الأوسط، يجمع ما نراه في مشاريعنا والأسواق التي نعمل فيها.",bw4:"احصلوا على العدد الأول",n7:"بوادر",n6:"العملاء",ch:"أعمال للعملاء",cp:"مختارات من عملائنا وما قدمناه لكل منهم، من الاستراتيجية إلى البرمجيات. هذه بعض المشاريع من أكثر من 90 مشروعاً أنجزها الفريق منذ 2014، وكثير غيرها لعملاء طلبوا عدم ذكر أسمائهم.",fa:"الكل",fs:"استراتيجية",fw:"برمجيات",stag:"شاشات حقيقية من نَسَق وسمارت تراك وZAYA",fl1:"لوحة العمليات",fl2:"المنصة وتطبيق السائق، صُمّما معاً",fl3:"استلام المركبة وتسليمها: قائمة فحص لكل عملية",fl4:"تسجيل الدخول بالعربية والإنجليزية",fln:"شاشات من تصاميم سمارت تراك المعتمدة. الأسماء والأرقام بيانات تجريبية، ولا نذكر اسم العميل.",dl3:"النموذج",dl3v:"يتعرف على أكثر من 70 قطعة",dl4v:"تصميم المنتج وتطبيقات الويب والجوال ونموذج الذكاء الاصطناعي",k5m:"ZAYA · 2025 · تصميم المنتج وتطبيق الجوال",k5h:"المقاس الصحيح من صورة",k5p:"تطبيق جوال يأخذ قياسات الجسم من كاميرا الهاتف ويحوّلها إلى مقاس لكل قطعة، فيشتري المتسوق المقاس الصحيح من أول مرة. التطبيق متاح على App Store وGoogle Play.",dl5v:"المتسوقون وعلامات الأزياء",dl6v:"نموذج العمل وتصميم تجربة المستخدم والواجهات وتطبيق الجوال",zyn:"شاشات من تطبيق ZAYA: اختيار طريقة القياس، ومسح الجسم، ونتيجة القياسات، والاقتراحات المناسبة للمقاس.",sc1:"لوحة القيادة لمدير المدرسة",sc2:"يوم المعلم: الحصص والتقدم والجدول",sc3:"الجدول الآلي: 759 حصة موزعة، مع شرح التعارضات",sc4:"رادار المخاطر الطلابية والتنبيهات الذكية",scn:"شاشات حقيقية من منصة نَسَق. البيانات من المدرسة التجريبية المدمجة في النظام.",f1:"مشروعاً منجزاً",f2:"أول مشروع لعميل",f3:"مكتبان، الدمام والقاهرة",f4:"تخصصات في فريق واحد: الاستراتيجية والبرمجيات والذكاء الاصطناعي",k2c:"الصيانة التنبؤية",k3c:"استراتيجية التسعير والإطلاق",k4c:"استراتيجية دخول السوق",mA:"سنترا",mB:"جوك",mC:"قشقاي",mk1:"السعودية",mk2:"مصر",n1:"أعمالنا",n2:"الخدمات",n3:"طريقة العمل",n4:"السجل",n5:"التواصل",cta:"احجزوا اتصالاً",
+hm:"UVAII Venture Studio · الدمام والقاهرة",h1:"نحوّل الأفكار إلى شركات.",hs:"الاستراتيجية والبرمجيات والذكاء الاصطناعي تحت سقف واحد. فريق واحد من المستشارين والمهندسين والمستثمرين يعمل مع المجموعات العائلية والشركات المدرجة والجهات الحكومية والشركات الناشئة الممولة في السعودية والخليج وجنوب شرق آسيا. أكثر من 90 مشروعاً منذ 2014.",b1:"تحدثوا مع أحد المؤسسَين",b2:"أعمال مختارة",
+z1:"د. أحمد زلط",z2:"الشريك المؤسس والرئيس التنفيذي",m1:"د. محمود سلطان",m2:"الشريك المؤسس ورئيس الابتكار",
+nm:"بعض العملاء الذين عملنا معهم",c1:"نيسان مصر",c2:"مرسول",c3:"منشآت",c4:"حسن علام",c5:"أديداس",
+wh:"منتجات صممناها وبنيناها",wp:"ثلاث منصات أخذها فريقنا من الفكرة إلى منتج يعمل. وإلى جانبها أكثر من 90 مشروعاً في الاستراتيجية والبرمجيات، تجدون بعضها في القسم التالي.",
+k1s:"منصة للمعلمين وقادة المدارس وأولياء الأمور",k1m:"نَسَق · 2025 · الهوية وتصميم المنتج وبناؤه",k1h:"نظام عربي واحد لإدارة المدرسة السعودية",k1p:"تجمع نَسَق الجداول والحضور والواجبات والسلوك والنتائج في منصة واحدة. يرى المعلم يومه، ويرى المدير المدرسة كلها، ويُنبّه رادار المخاطر إلى الطلاب الذين يحتاجون دعماً.",dl1:"المستخدمون",dl1v:"المعلمون والمديرون وأولياء الأمور والطلاب",dl2:"عملنا",dl2v:"الهوية البصرية وتصميم المنتج والهندسة",
+k2s:"قطعة يتعرف عليها النموذج من صورة",k2m:"سمارت تراك لمشغّل أساطيل سعودي · 2026 · منصة ونموذج ذكاء اصطناعي",k2h:"توقع الأعطال قبل وقوعها",k2p:"منصة للسائقين وفرق الصيانة ومديري العمليات. يتعلم نموذجها من سجل الاستبدال لكل مركبة ليتوقع القطعة التي ستتعطل لاحقاً، فتُستبدل القطع وفق جدول بدلاً من التوقف على الطريق.",
+k3s:"طرازات سُعّرت وخُطط لإطلاقها",k3m:"نيسان مصر · 2019 · استراتيجية التسعير والإطلاق",k3h:"ثلاثة طرازات، سُعّرت وخُطط لإطلاقها",k3p:"حددنا سعر سنترا وجوك وقشقاي ومواصفاتها للسوق المصري، وكتبنا استراتيجية الإطلاق للطرازات الثلاثة.",
+k4s:"سوقان في خطة دخول واحدة",k4m:"مرسول · 2020 · استراتيجية دخول السوق",k4h:"خطة واحدة لسوقين",k4p:"أرادت منصة التوصيل زيادة حصتها في البلدين، فدرسنا السوقين وكتبنا خطة واحدة لاختراق السوق تغطي الاثنين.",
+sh:"ماذا نقدم",sp:"ست ممارسات تحت سقف واحد. تشتري أغلب الشركات الاستراتيجية من جهة والبرمجيات من أخرى والذكاء الاصطناعي من ثالثة، أما نحن فنقدمها كلها بالفريق نفسه، فتُختبر الخطة على ما يمكن بناؤه فعلاً.",
+s1:"الاستراتيجية ودخول الأسواق",s1p:"قرارات قابلة للتنفيذ، مبنية على بحث داخل السوق نفسه.",s1a:"خطط دخول السوق السعودي والخليجي",s1b:"التسعير ونماذج الأعمال",s1c:"دراسات الاستثمار والجدوى",s1d:"برامج نمو للشركات الناشئة والصغيرة",
+s2:"البرمجيات والمنتجات",s2p:"منصات ويب وتطبيقات جوال يصممها ويبنيها فريقنا في القاهرة.",s2a:"تصميم المنتج وأبحاث المستخدمين",s2b:"تطوير الويب والجوال",s2c:"العربية والإنجليزية من الإصدار الأول",s2d:"تسليمكم الكود والوثائق",
+s3:"الذكاء الاصطناعي والأتمتة",s3p:"نماذج ووكلاء يؤدون مهمة واحدة داخل أعمالكم، ويراجعها موظفوكم.",s3a:"التنبؤ والرؤية الحاسوبية",s3b:"وكلاء يجهزون العمل ليُعتمد",s3c:"سير عمل الوكلاء على منصتنا OrxestraAI",s3d:"قياس النتائج مقارنة بخط أساس متفق عليه",sn:"لا نتولى العمليات اليومية أو الخدمات اللوجستية أو التوظيف للعملاء.",
+ah:"كيف يبدأ المشروع",ap:"يبدأ أغلب عملائنا بتشخيص مدفوع برسوم ثابتة، يحصلون فيه على نموذج عملي ودراسة جدوى قبل الالتزام بالبناء الكامل.",a1:"التشخيص",a1p:"سؤال واحد عن أعمالكم، نجيب عنه بالمقابلات وبياناتكم ونموذج عملي.",a2:"القرار",a2p:"تقررون البناء أو التوقف، والنموذج والأرقام أمامكم. ويُحدد الجدول الزمني بعد تحليلنا.",a3:"البناء",a3p:"نبني على دورات عمل تنتهي كل منها بعرض. وإذا وقعتم خلال 60 يوماً تُخصم رسوم التشخيص كاملة.",
+mh:"طرق العمل معنا",mp:"نتفق معكم على النموذج قبل بدء العمل.",m1f:"الشركات والمجموعات العائلية",mm1:"مراحل بسعر ثابت",m1p:"لكل مرحلة نطاق ورسوم متفق عليها، وتعتمدون المرحلة التالية بعد تسلّم السابقة.",m2f:"الشركات الناشئة الممولة",mm2:"فريق منتج",m2p:"ينضم مسؤول منتج ومهندسون خبراء إلى فريقكم ويصدرون تحديثاً كل أسبوعين بينما توظفون.",m3f:"نتائج قابلة للقياس",mm3:"رسوم مرتبطة بالنتيجة",m3p:"رسوم ثابتة أقل مع نسبة من نتيجة نتفق على طريقة قياسها قبل البدء.",m4f:"المشاريع الجديدة",mm4:"شراكة في المشروع",m4p:"نموّل جزءاً من فريق التقنية والذكاء الاصطناعي مقابل حصة في الشركة الجديدة.",
+rh:"اثنا عشر عاماً من العمل",rp:"أكثر من 90 مشروعاً منذ 2014، لحكومات وشركات متعددة الجنسيات ومجموعات عائلية وشركات ناشئة. أدناه المحطات التي يمكننا ذكرها، وكثير من بقية الأعمال أُنجز بموجب اتفاقيات سرية.",
+fh:"المؤسسان",fp:"يقود د. أحمد زلط ود. محمود سلطان UVAII معاً. يحمل كلاهما الدكتوراه في إدارة الأعمال من International Business School of Scandinavia، ويحضر أحدهما كل اتصال أول.",
+z3:"يقود د. أحمد العلاقات مع العملاء والشراكات، وقدّم المشورة لمنشآت وCODE في نمو الشركات الناشئة بالسعودية.",z4:"قبل UVAII: نستله، أديداس، مجموعة العربي",m3x:"يقود د. محمود الابتكار والذكاء الاصطناعي والمشاريع الجديدة، وهو أيضاً شريك مؤسس ورئيس تنفيذي لشركة الروبوتات Physical AI.",m4x:"قبل UVAII: EY، نيسان مصر، الأمم المتحدة، مؤسسة كلينتون",
+kh:"أخبرونا بما تريدون بناءه أو إصلاحه.",kp:"ثلاثون دقيقة مع أحد المؤسسَين، وسنخبركم بصراحة إن كنا الفريق المناسب ومن أين يمكنكم البدء.",b3:"احجزوا 30 دقيقة",
+o1:"الدمام، المقر الرئيسي",o1p:"مبنى 8353، طريق الملك سعود، حي الصفا، الدمام 34222، المملكة العربية السعودية",o2:"القاهرة، مصر",o2p:"فريق الهندسة والتصميم والذكاء الاصطناعي",o3:"البريد الإلكتروني",o4:"الهاتف",
+ft:"شركة UVAIIVS، المملكة العربية السعودية، سجل تجاري 7054401216",fc:"© 2026 UVAII Venture Studio"};
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>{if(!(e.dataset.t in EN))EN[e.dataset.t]=e.textContent});
+let L='en';const X=a=>a[L==='ar'?1:0];const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const T=[[2014,[['Adidas','أديداس','In-store customer-behaviour software','برنامج لرصد سلوك العملاء داخل المتاجر']]],
+[2017,[['EY','EY','International due-diligence management','إدارة الفحص النافي للجهالة الدولي'],['TotalEnergies','توتال إنرجيز','Location-based clock-in','تسجيل الحضور بالموقع']]],
+[2019,[['Nissan Egypt','نيسان مصر','Pricing and launch of three models','تسعير وإطلاق ثلاثة طرازات'],['Hassan Allam','حسن علام','HR system','نظام موارد بشرية']]],
+[2020,[['Mrsool','مرسول','Saudi and Egypt market entry','دخول السوقين السعودي والمصري'],['GIZ','GIZ','SDG training game','لعبة تدريبية لأهداف التنمية المستدامة'],['Public sector','جهات حكومية','Financial-inclusion app programme, 2020–21','برنامج تطبيق للشمول المالي، 2020–2021',1]]],
+[2023,[['PPA','PPA','Product-placement marketplace, built from zero','منصة للإعلان داخل الأعمال الفنية من الصفر']]],
+[2024,[['CODE','CODE','Startup growth advisory','استشارات نمو الشركات الناشئة']]],
+[2025,[['NASSAQ','نَسَق','School platform','منصة المدارس'],['ZAYA','ZAYA','Sizing app from photos','تطبيق المقاسات من الصور'],["Monsha'at",'منشآت','Startup and SME growth advisory','استشارات نمو المنشآت'],['Government programme','برنامج حكومي','National worker certification platform','منصة وطنية لاعتماد العمال',1]]],
+[2026,[['Smart Track','سمارت تراك','Predictive maintenance AI for a Saudi fleet','ذكاء اصطناعي للصيانة التنبؤية لأسطول سعودي']],1]];
+const SE=[['Fintech','التقنية المالية','trend'],['Logistics and fleets','اللوجستيات والأساطيل','map'],['Education','التعليم','check'],['E-commerce and retail','التجارة والتجزئة','bag'],['Delivery','التوصيل','pin'],['Healthcare','الرعاية الصحية','users'],['Charities','الجمعيات الخيرية','users'],['Media production','الإنتاج الإعلامي','game'],['Automotive','السيارات','tag'],['Construction','الإنشاءات','check'],['Energy','الطاقة','rocket'],['Food and beverage','الأغذية والمشروبات','bag']];
+const rec=()=>{const ar=L==='ar';$('tl2').innerHTML=T.map(t=>`<div class="yr2${t[2]?' hl':''}"><div class="y ltr">${t[0]}</div><div class="dot"></div><ul>${t[1].map(e=>`<li class="${e[4]?'nda':''}"><b>${esc(ar?e[1]:e[0])}${e[4]?(ar?' (سري)':' (NDA)'):''}</b>${esc(ar?e[3]:e[2])}</li>`).join('')}</ul></div>`).join('');
+if(typeof svg==='function')$('sect').innerHTML=SE.map(x=>`<span>${svg(x[2])}${esc(ar?x[1]:x[0])}</span>`).join('')};
+$('lang').addEventListener('click',()=>{L=L==='en'?'ar':'en';const ar=L==='ar';document.documentElement.lang=L;document.documentElement.dir=ar?'rtl':'ltr';$('lang').textContent=ar?'English':'العربية';
+document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.textContent=ar&&AR[k]?AR[k]:EN[k]});rec()});
+
+const I={tag:'<path d="M12.6 2.6 21 11l-9 9-8.4-8.4V2.6z"/><circle cx="8" cy="7" r="1.5"/>',
+map:'<path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/>',
+check:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="m9 12 2 2 4-4"/>',
+pin:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',
+users:'<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/>',
+bag:'<path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/>',
+game:'<rect x="2.5" y="7" width="19" height="11" rx="4"/><path d="M7 11v3M5.5 12.5h3"/><circle cx="16" cy="11.5" r="1"/><circle cx="18" cy="13.5" r="1"/>',
+trend:'<path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/>',
+rocket:'<path d="M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2"/><path d="M9 15 6 12c2-6 7-9 15-9 0 8-3 13-9 15z"/><circle cx="15" cy="9" r="1.5"/>'};
+const svg=k=>`<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
+const C=[
+['nissan','Nissan Egypt','نيسان مصر',2019,'s','tag',['Pricing and launch strategy for three models','استراتيجية التسعير والإطلاق لثلاثة طرازات'],['We set the price and feature set of the Sentra facelift, Juke and Qashqai for the Egyptian market, and wrote the launch strategy for all three.','حددنا سعر سنترا المحدّثة وجوك وقشقاي ومواصفاتها للسوق المصري، وكتبنا استراتيجية الإطلاق للطرازات الثلاثة.']],
+['mrsool','Mrsool','مرسول',2020,'s','map',['Market entry plan for Saudi Arabia and Egypt','خطة دخول السوق في السعودية ومصر'],['The delivery platform wanted to grow its share in both countries. We studied the two markets and wrote one market penetration plan covering both.','أرادت منصة التوصيل زيادة حصتها في البلدين، فدرسنا السوقين وكتبنا خطة واحدة لاختراق السوق تغطي الاثنين.']],
+['ey','EY','EY',2017,'s','check',['International due-diligence management','إدارة مشاريع الفحص النافي للجهالة الدولية'],['Management of international due-diligence projects.','إدارة مشاريع دولية للفحص النافي للجهالة.']],
+['monshaat',"Monsha'at",'منشآت',2025,'s','trend',['Growth advisory for startups and SMEs','استشارات النمو للشركات الناشئة والصغيرة والمتوسطة'],['Advice on growth for Saudi startups and small and medium enterprises.','استشارات في النمو للشركات الناشئة والصغيرة والمتوسطة في السعودية.']],
+['code','CODE, Center of Digital Entrepreneurship','مركز ريادة الأعمال الرقمية CODE',2024,'s','rocket',['Growth advisory for Saudi startups','استشارات النمو للشركات الناشئة السعودية'],['Advice on growth for startups in the Saudi digital entrepreneurship programme.','استشارات في النمو لشركات ناشئة في برنامج ريادة الأعمال الرقمية السعودي.']],
+['hassanallam','Hassan Allam Holding','حسن علام القابضة',2019,'w','users',['HR system for a major construction group','نظام موارد بشرية لمجموعة إنشاءات كبرى'],['A human resources system built for one of the largest construction groups in the region.','نظام للموارد البشرية بُني لإحدى أكبر مجموعات الإنشاءات في المنطقة.']],
+['totalenergies','TotalEnergies','توتال إنرجيز',2017,'w','pin',['Location-based clock-in for field workers','تسجيل الحضور بالموقع للعاملين الميدانيين'],['Field workers clock in and out from the site itself, so attendance is recorded where the work happens.','يسجّل العاملون الميدانيون حضورهم وانصرافهم من موقع العمل نفسه، فيُسجَّل الحضور حيث يتم العمل.']],
+['giz','GIZ','GIZ',2020,'w','game',['Training game on the Sustainable Development Goals','لعبة تدريبية عن أهداف التنمية المستدامة'],['A game that teaches the Sustainable Development Goals through play.','لعبة تعلّم أهداف التنمية المستدامة من خلال اللعب.']],
+['adidas','Adidas','أديداس',2014,'w','bag',['In-store software that records how customers move and buy','برنامج داخل المتاجر يرصد حركة العملاء وقرارات الشراء'],['Software in the store that records how shoppers move through it and what they buy.','برنامج داخل المتجر يسجّل كيف يتحرك المتسوقون فيه وماذا يشترون.']]];
+let F='all';
+const cards=()=>{const ar=L==='ar';$('cgrid').innerHTML=C.filter(c=>F==='all'||c[4]===F).map((c,i)=>`<article class="cc ${c[4]}" style="animation-delay:${i*45}ms"><div class="top2"><img src="img/logo/${c[0]}.png" alt="${esc(c[1])}" loading="lazy"><span class="yr ltr">${c[3]}</span></div><div class="ic"><span>${svg(c[5])}</span><em>${c[4]==='s'?(ar?'استراتيجية':'Strategy'):(ar?'برمجيات':'Software')}</em></div><h3>${esc(X(c[6]))}</h3><p>${esc(X(c[7]))}</p><div class="who">${esc(ar?c[2]:c[1])}</div></article>`).join('')+`<article class="cc more2"><div class="big2 ltr">90<span>+</span></div><h3>${ar?'وهذه بعض أعمالنا فقط':'And many more'}</h3><p>${ar?'أكثر من 90 مشروعاً منذ 2014 لشركات وجهات حكومية وشركات ناشئة، بعضها تحت اتفاقيات سرية. اطلبوا أمثلة قريبة من مجالكم.':'More than 90 projects since 2014 for companies, public bodies and startups, some under confidentiality agreements. Ask us for examples close to your sector.'}</p><a class="tl" href="https://calendar.app.google/ag5aUw5a8vAUa6hF8">${ar?'اطلبوا أمثلة':'Ask for examples'}</a></article>`};
+document.querySelectorAll('.flt button').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.flt button').forEach(x=>x.classList.toggle('on',x===b));F=b.dataset.f;cards()}));
+$('lang').addEventListener('click',cards);cards();rec();document.querySelectorAll('.ico[data-i]').forEach(e=>e.innerHTML=svg(e.dataset.i));
+
+I.brief='<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/>';
+I.mega='<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>';
+I.code='<path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/>';
+I.ai='<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/>';
+I.chart='<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>';
+I.coin='<circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.6-1-1.7-1.5-3-1.5-1.7 0-3 .9-3 2s1.3 1.7 3 2 3 .9 3 2-1.3 2-3 2c-1.3 0-2.4-.5-3-1.5M12 6.5v11"/>';
+I.bulb='<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>';
+I.cal='<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>';I.chat='<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-5A8 8 0 1 1 21 12z"/>';I.mail='<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>';I.phone='<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/>';I.flag='<path d="M5 21V4M5 4h11l-2 4 2 4H5"/>';
+const SV=[['brief','Management Consulting','الاستشارات الإدارية','Strategy, market entry, pricing and business models, based on research in the market itself.','الاستراتيجية ودخول الأسواق والتسعير ونماذج الأعمال، بناءً على بحث داخل السوق نفسه.',[['Market entry','دخول الأسواق'],['Pricing','التسعير'],['Feasibility','دراسات الجدوى'],['Business models','نماذج الأعمال']]],
+['mega','Marketing and Growth','التسويق والنمو','Go-to-market plans and growth programmes that bring the first customers and the next thousand.','خطط الدخول إلى السوق وبرامج النمو التي تجلب أول العملاء والألف التالية.',[['Go-to-market','خطط الإطلاق'],['Positioning','التموضع'],['Growth programmes','برامج النمو']]],
+['code','Software Development','تطوير البرمجيات','Web platforms and mobile apps, designed and built by our engineering team, Arabic and English from day one.','منصات ويب وتطبيقات جوال يصممها ويبنيها فريقنا الهندسي، بالعربية والإنجليزية من اليوم الأول.',[['Product design','تصميم المنتج'],['Web and mobile','الويب والجوال'],['Code handover','تسليم الكود']]],
+['ai','Artificial Intelligence','الذكاء الاصطناعي','Models and AI agents that do one job inside your business, measured against a baseline you agree.','نماذج ووكلاء ذكاء اصطناعي يؤدون مهمة واحدة داخل أعمالكم، وتُقاس نتائجهم مقارنة بخط أساس متفق عليه.',[['Prediction','التنبؤ'],['Computer vision','الرؤية الحاسوبية'],['AI agents','وكلاء الذكاء الاصطناعي'],['OrxestraAI','OrxestraAI']]],
+['chart','Data Analysis','تحليل البيانات','Dashboards and analysis that turn the data you already have into decisions.','لوحات معلومات وتحليلات تحوّل البيانات الموجودة لديكم إلى قرارات.',[['Dashboards','لوحات المعلومات'],['KPIs','مؤشرات الأداء'],['Data strategy','استراتيجية البيانات']]],
+['coin','Tech Investment','الاستثمار في التطبيقات','We co-fund the technology and AI team of new ventures in return for equity, and build the company with you.','نموّل جزءاً من فريق التقنية والذكاء الاصطناعي للمشاريع الجديدة مقابل حصة، ونبني الشركة معكم.',[['Co-funding','التمويل المشترك'],['Equity partnership','الشراكة بالحصص'],['Venture building','بناء المشاريع']],1]];
+const ST=[['bulb','Idea','الفكرة','We test the idea with the people who would pay for it.','نختبر الفكرة مع من سيدفعون مقابلها.',[1,0,1]],
+['brief','Business model','نموذج العمل','Market, pricing, numbers and the business case.','السوق والتسعير والأرقام ودراسة الجدوى.',[1,0,0]],
+['code','Product','المنتج','Design and build the platform and apps.','تصميم المنصة والتطبيقات وبناؤها.',[0,1,1]],
+['ai','AI','الذكاء الاصطناعي','Models and agents built into the product.','نماذج ووكلاء داخل المنتج نفسه.',[0,1,1]],
+['flag','Launch and growth','الإطلاق والنمو','First customers, marketing and the numbers to watch.','أول العملاء والتسويق والأرقام التي نتابعها.',[1,1,1]],
+['coin','Investment','الاستثمار','We co-fund the team and hold equity with you.','نموّل الفريق مع المؤسسين ونشاركهم الحصص.',[1,0,0]]];
+const svc=()=>{const ar=L==='ar',sv=(k,z)=>svg(k).replace('width="20" height="20"',`width="${z}" height="${z}"`);
+$('sx').innerHTML=SV.map((x,i)=>`<article class="sv2${x[6]?' dk':''}"><span class="no ltr">0${i+1}</span><div class="ic2">${sv(x[0],24)}</div><h3>${esc(ar?x[2]:x[1])}</h3><p>${esc(ar?x[4]:x[3])}</p><ul>${x[5].map(t=>`<li>${esc(ar?t[1]:t[0])}</li>`).join('')}</ul></article>`).join('');
+$('flow').innerHTML=ST.map((x,i)=>`<div class="st"><div class="c">${sv(x[0],24)}</div><small class="ltr">0${i+1}</small><h3>${esc(ar?x[2]:x[1])}</h3><p>${esc(ar?x[4]:x[3])}</p><div class="dots"><i class="b${x[5][0]?' on':''}"></i><i class="t${x[5][1]?' on':''}"></i><i class="a${x[5][2]?' on':''}"></i></div></div>`).join('')};
+const prow=()=>{const ar=L==='ar';$('prow').innerHTML=SV.map(x=>`<a href="#services"><span>${svg(x[0])}</span>${esc(ar?x[2]:x[1])}</a>`).join('')};
+$('lang').addEventListener('click',()=>{svc();prow()});svc();prow();document.querySelectorAll('.ico[data-i],.spi[data-i],.credit [data-i],.ci[data-i]').forEach(e=>e.innerHTML=svg(e.dataset.i).replace('width="20" height="20"','width="22" height="22"'));document.querySelectorAll('.chips3 i[data-i]').forEach(e=>e.innerHTML=svg(e.dataset.i).replace('width="20" height="20"','width="16" height="16"'));
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n;if(matchMedia('(prefers-reduced-motion:reduce)').matches||n>500)return;const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1100);el.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)}),{threshold:.5});document.querySelectorAll('.cnt').forEach(el=>co.observe(el));
+rec();
+}
+</script>
+</body></html>
