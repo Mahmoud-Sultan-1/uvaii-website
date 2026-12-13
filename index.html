@@ -377,10 +377,24 @@ html[lang=ar] .ar-only{display:grid}[data-l]{display:none}html[lang=en] [data-l=
 .cgp li:hover .rf{transform:translateY(-5px) scale(1.04);box-shadow:0 0 0 2px var(--or),0 20px 30px -16px rgba(232,102,28,.45)}
 @media(max-width:1000px){.cmap{grid-template-columns:1fr}.cgp+.cgp{border-inline-start:0;border-top:1px solid var(--line)}.cgp:first-child ul{--n:3}.cgp+.cgp ul{--n:3}}
 @media(max-width:480px){.cgp:first-child ul,.cgp+.cgp ul{--n:2}.rf{width:64px;height:64px}}
-.tlw{overflow:visible;margin:0;padding:0}#tl2{display:flex;flex-direction:column;gap:30px}
-.tlr{overflow-x:auto;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px) 10px;scrollbar-width:thin}
-.tl2.wide{grid-auto-columns:1fr}.tl2.wide .yr2 ul{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:10px}
-@media(max-width:1199px){.tl2{grid-auto-columns:210px}.tl2.wide{grid-auto-columns:auto}.tl2.wide .yr2 ul{grid-template-columns:repeat(8,196px)}}
+@media(min-width:1200px){.tl2{grid-auto-columns:minmax(0,1fr)}}
+@media(min-width:701px) and (max-width:1199px){.tl2{grid-auto-columns:210px}}
+@media(max-width:700px){.tlw{overflow:visible;margin:0;padding:0}
+.tl2{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:1fr;min-width:0;padding-inline-start:28px}
+.tl2:before{top:8px;bottom:8px;left:6px;right:auto;width:2px;height:auto;background:linear-gradient(180deg,var(--line),var(--or))}
+[dir=rtl] .tl2:before{left:auto;right:6px;background:linear-gradient(180deg,var(--line),var(--or))}
+.yr2{position:relative;padding:0 0 26px}
+.yr2 .y{height:auto;margin-bottom:10px;font-size:24px}
+.yr2 .dot{position:absolute;inset-inline-start:-28px;top:9px;margin:0}
+.yf{display:none}}
+.yr2{display:flex;flex-direction:column}
+.yf{flex:1;position:relative;margin-top:12px;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;overflow:hidden}
+.yf .yv{position:absolute;top:0;bottom:46px;left:0;right:12px;display:flex;align-items:center;justify-content:flex-end;writing-mode:vertical-rl;font:800 clamp(56px,6vw,84px)/1 "Inter Tight",Inter,sans-serif;letter-spacing:.06em;color:transparent;-webkit-text-stroke:1.2px #DCDCD6;background:linear-gradient(180deg,transparent 30%,rgba(232,102,28,.55) 50%,transparent 70%);background-size:100% 300%;-webkit-background-clip:text;background-clip:text;animation:yshine 6s ease-in-out infinite;animation-delay:var(--d);opacity:0;transition:opacity .6s}
+.yf.big .yv{opacity:1}
+@keyframes yshine{0%{background-position:0 100%}60%,100%{background-position:0 0}}
+.yf em{position:relative;font-style:normal;letter-spacing:normal;font-size:12.5px;font-weight:600;color:var(--ink2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px;margin-inline-end:12px;white-space:nowrap}
+.yf em b{color:var(--or);font-weight:700}
+@media(prefers-reduced-motion:reduce){.yf .yv{animation:none}}
 .ptop+.cinfo{margin:20px 0 26px;padding:0;border:0}
 </style></head><body>
 
@@ -502,7 +516,7 @@ html[lang=ar] .ar-only{display:grid}[data-l]{display:none}html[lang=en] [data-l=
 <div><b class="ltr">8</b><span data-t="u3">countries across the Middle East and Europe</span></div>
 <div><b class="ltr">10<em>+</em></b><span data-t="u4">sectors, from fintech to education</span></div>
 </div>
-<div class="tlw"><div id="tl2"></div></div>
+<div class="tlw"><div class="tl2" id="tl2"></div></div>
 <div class="cty"><p class="sub2" data-t="cyt">Countries we have worked in</p><div class="cmap"><div class="cgp"><small data-t="cyr1">Middle East and North Africa</small><ul><li><span class="rf"><img src="img/flag1/eg.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_eg">Egypt</span></li><li><span class="rf"><img src="img/flag1/sa.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_sa">Saudi Arabia</span></li><li><span class="rf"><img src="img/flag1/ae.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_ae">United Arab Emirates</span></li><li><span class="rf"><img src="img/flag1/bh.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_bh">Bahrain</span></li><li><span class="rf"><img src="img/flag1/kw.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_kw">Kuwait</span></li><li><span class="rf"><img src="img/flag1/om.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_om">Oman</span></li></ul></div><div class="cgp"><small data-t="cyr2">Europe</small><ul><li><span class="rf"><img src="img/flag1/gb.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_gb">United Kingdom</span></li><li><span class="rf"><img src="img/flag1/de.svg" alt="" width="72" height="72" loading="lazy"></span><span data-t="cy_de">Germany</span></li></ul></div></div></div>
 <div class="who4">
 <div><span class="ico" data-i="check"></span><h3 data-t="w1">Governments and public bodies</h3><p data-t="w1p">National programmes, regulators and public institutions.</p></div>
@@ -579,7 +593,7 @@ const T=[[2014,[['Adidas','أديداس','In-store customer-behaviour software',
 ['Studio',[['Physical AI','Physical AI','Robotics company in Al-Ahsa','شركة روبوتات في الأحساء',0,['sa'],1],['SkaleUp','SkaleUp','Business incubator in Al-Ahsa','حاضنة أعمال في الأحساء',0,['sa'],1],['Saaf','سَعَف','Marketplace for Al-Ahsa producers','سوق لمنتجي الأحساء',0,['sa'],1],['IWAN OS','IWAN OS','AI for property after-sales','ذكاء اصطناعي لخدمات ما بعد البيع العقاري',0,['eg'],1],['StructureOS','StructureOS','Structural engineering software','برنامج للهندسة الإنشائية',0,['eg'],1],['NUQTA','نقطة','Robot games and data for cafés','ألعاب روبوت وبيانات للمقاهي',0,['sa'],1],['Knowledge Foundation','مؤسسة المعرفة','Multilingual knowledge capture with AI','توثيق المعرفة بعدة لغات بالذكاء الاصطناعي',0,['sa'],1],['Kids learning','تعلّم الأطفال','Interactive learning for children in the Gulf','تعلّم تفاعلي للأطفال في الخليج',0,['sa'],1]],2]];
 const SE=[['Fintech','التقنية المالية','trend'],['Logistics and fleets','اللوجستيات والأساطيل','map'],['Education','التعليم','check'],['E-commerce and retail','التجارة والتجزئة','bag'],['Delivery','التوصيل','pin'],['Healthcare','الرعاية الصحية','users'],['Charities','الجمعيات الخيرية','users'],['Media production','الإنتاج الإعلامي','game'],['Automotive','السيارات','tag'],['Construction','الإنشاءات','check'],['Energy','الطاقة','rocket'],['Food and beverage','الأغذية والمشروبات','bag']];
 const FLN={eg:['Egypt','مصر'],sa:['Saudi Arabia','السعودية'],ae:['UAE','الإمارات'],bh:['Bahrain','البحرين'],kw:['Kuwait','الكويت'],om:['Oman','عُمان'],gb:['United Kingdom','المملكة المتحدة'],de:['Germany','ألمانيا']};
-const rec=()=>{const ar=L==='ar';const col=t=>`<div class="yr2${t[2]==1?' hl':''}${t[2]==2?' st':''}"><div class="y${t[2]==2?'':' ltr'}">${t[2]==2?(ar?'في الاستوديو':'In the studio'):t[0]}</div><div class="dot"></div><ul>${t[1].map(e=>`<li class="${e[4]?'nda':''}"><b>${esc(ar?e[1]:e[0])}${e[4]?(ar?' (سري)':' (NDA)'):''}${e[6]?`<em class="tg">${ar?'مشروع ناشئ':'Venture'}</em>`:''}</b>${esc(ar?e[3]:e[2])}${e[5]?`<span class="fls">${e[5].map(c=>`<img src="img/flag/${c}.svg" alt="${FLN[c][ar?1:0]}" title="${FLN[c][ar?1:0]}" width="20" height="15">`).join('')}</span>`:''}</li>`).join('')}</ul></div>`;const G=[T.filter(t=>!t[2]),T.filter(t=>t[2]==1),T.filter(t=>t[2]==2)];$('tl2').innerHTML=G.map((g,i)=>`<div class="tlr"><div class="tl2${i?' wide':''}">${g.map(col).join('')}</div></div>`).join('');
+const fitYf=()=>document.querySelectorAll('.yf').forEach(f=>{f.classList.toggle('big',f.clientHeight>200);f.style.display='';if(f.clientHeight<40)f.querySelector('.yv').style.display='none'});addEventListener('resize',()=>requestAnimationFrame(fitYf));const rec=()=>{const ar=L==='ar';$('tl2').innerHTML=T.map((t,i)=>`<div class="yr2${t[2]==1?' hl':''}${t[2]==2?' st':''}"><div class="y${t[2]==2?'':' ltr'}">${t[2]==2?(ar?'في الاستوديو':'In the studio'):t[0]}</div><div class="dot"></div><ul>${t[1].map(e=>`<li class="${e[4]?'nda':''}"><b>${esc(ar?e[1]:e[0])}${e[4]?(ar?' (سري)':' (NDA)'):''}${e[6]?`<em class="tg">${ar?'مشروع ناشئ':'Venture'}</em>`:''}</b>${esc(ar?e[3]:e[2])}${e[5]?`<span class="fls">${e[5].map(c=>`<img src="img/flag/${c}.svg" alt="${FLN[c][ar?1:0]}" title="${FLN[c][ar?1:0]}" width="20" height="15">`).join('')}</span>`:''}</li>`).join('')}</ul>${t[2]?'':`<div class="yf" style="--d:${i*0.5}s"><span class="yv ltr" aria-hidden="true">${t[0]}</span><em>${ar?(t[1].length>2?`<b class="ltr">${t[1].length}</b> مشاريع`:(t[1].length==2?'<b>مشروعان</b>':'<b>مشروع واحد</b>')):`<b class="ltr">${t[1].length}</b> ${t[1].length>1?'projects':'project'}`}</em></div>`}</div>`).join('');requestAnimationFrame(fitYf);
 if(typeof svg==='function')$('sect').innerHTML=SE.map(x=>`<span>${svg(x[2])}${esc(ar?x[1]:x[0])}</span>`).join('')};
 $('lang').addEventListener('click',()=>{L=L==='en'?'ar':'en';const ar=L==='ar';document.documentElement.lang=L;document.documentElement.dir=ar?'rtl':'ltr';$('lang').textContent=ar?'English':'العربية';
 document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.textContent=ar&&AR[k]?AR[k]:EN[k]});document.querySelectorAll('[data-ph]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.placeholder;e.placeholder=ar?AR[e.dataset.ph]:e.dataset.en});rec()});
