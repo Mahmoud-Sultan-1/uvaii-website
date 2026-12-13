@@ -391,21 +391,27 @@ html[lang=ar] .ar-only{display:grid}[data-l]{display:none}html[lang=en] [data-l=
 
 .ptop+.cinfo{margin:20px 0 26px;padding:0;border:0}
 
-.yr2:not(.hl):not(.st) ul{flex:1}
-.yr2:not(.hl):not(.st) li{flex:1;display:flex;flex-direction:column;transition:border-color .3s,box-shadow .3s}
+.yr2:not(.hl):not(.st) li{display:flex;flex-direction:column;transition:border-color .3s,box-shadow .3s}
 .yr2:not(.hl):not(.st) li:hover{border-color:#F3C9AE;box-shadow:0 6px 18px rgba(14,17,22,.06)}
-.lgo{flex:1;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center;margin-top:12px;border-top:1px dashed var(--line);padding-top:12px}
+.lgo{height:84px;display:flex;align-items:center;justify-content:center;border-top:1px dashed var(--line)}.yr2:not(.few) .lgo{display:none}
 .lgo img{max-width:72%;max-height:46px;object-fit:contain;filter:grayscale(1);opacity:.5;transition:filter .35s,opacity .35s,transform .35s}
 .yr2 li:hover .lgo img{filter:none;opacity:1;transform:scale(1.04)}
 .lgo i{width:46px;height:46px;border-radius:50%;background:#FFF1E8;color:var(--or);display:grid;place-items:center;font:700 15px/1 Inter,sans-serif;font-style:normal}
 .lgo i svg{width:22px;height:22px}
-.lgo.off{display:none}.lgo{margin-top:10px;padding-top:10px}
+.lgo{margin-top:10px;padding-top:10px}
 .yr2.hl li,.yr2.st li{position:relative;padding:9px 12px}
 .yr2.hl li b,.yr2.st li b{margin-bottom:1px}.yr2.st li em.tg{display:none}
 .yr2.hl li .fls,.yr2.st li .fls{margin-top:6px}.yr2.hl li .fls img,.yr2.st li .fls img{width:16px;height:12px}
 .yr2.hl li .ds,.yr2.st li .ds{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.38}
 .yr2.hl li:hover .ds,.yr2.st li:hover .ds{-webkit-line-clamp:unset}
 .yr2.hl ul,.yr2.st ul{gap:8px}
+
+.yf{flex:1;position:relative;min-height:0;margin-top:14px;overflow:hidden}.yf .yv{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%)}
+.yf .yv{writing-mode:vertical-rl;font-family:"Inter Tight",Inter,sans-serif;font-weight:800;line-height:1;letter-spacing:.04em;color:transparent;-webkit-text-stroke:1.2px #D9D9D3;background:linear-gradient(180deg,transparent 30%,rgba(232,102,28,.6) 50%,transparent 70%);background-size:100% 300%;-webkit-background-clip:text;background-clip:text;animation:yshine 6s ease-in-out infinite;animation-delay:var(--d);user-select:none}
+@keyframes yshine{0%{background-position:0 100%}60%,100%{background-position:0 0}}
+.yf.off{visibility:hidden}
+@media(prefers-reduced-motion:reduce){.yf .yv{animation:none}}
+@media(max-width:700px){.yf{display:none}.lgo{display:none!important}}
 </style></head><body>
 
 <header class="top"><div class="tn">
@@ -606,8 +612,8 @@ const FLN={eg:['Egypt','مصر'],sa:['Saudi Arabia','السعودية'],ae:['UAE
 const LGM={'Adidas':'logo/adidas','EY':'logo/ey','TotalEnergies':'logo/totalenergies','Nissan Egypt':'logo/nissan','Hassan Allam':'logo/hassanallam','Mrsool':'logo/mrsool','GIZ':'logo/giz','CODE':'logo/code',"Monsha'at":'logo/monshaat','We Code For You':'partner/wecodeforyou'};
 const SHD='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>';
 const lgo=e=>LGM[e[0]]?`<span class="lgo"><img src="img/${LGM[e[0]]}.png" alt="" loading="lazy"></span>`:`<span class="lgo"><i>${e[4]?SHD:esc(e[0].slice(0,1))}</i></span>`;
-const fitLgo=()=>document.querySelectorAll('.lgo').forEach(g=>{g.classList.remove('off');if(g.clientHeight<58)g.classList.add('off')});addEventListener('resize',()=>requestAnimationFrame(fitLgo));
-const rec=()=>{const ar=L==='ar';$('tl2').innerHTML=T.map((t,i)=>`<div class="yr2${t[2]==1?' hl':''}${t[2]==2?' st':''}"><div class="y${t[2]==2?'':' ltr'}">${t[2]==2?(ar?'في الاستوديو':'In the studio'):t[0]}</div><div class="dot"></div><ul>${t[1].map(e=>`<li class="${e[4]?'nda':''}"><b>${esc(ar?e[1]:e[0])}${e[4]?(ar?' (سري)':' (NDA)'):''}${e[6]?`<em class="tg">${ar?'مشروع ناشئ':'Venture'}</em>`:''}</b><span class="ds">${esc(ar?e[3]:e[2])}</span>${e[5]?`<span class="fls">${e[5].map(c=>`<img src="img/flag/${c}.svg" alt="${FLN[c][ar?1:0]}" title="${FLN[c][ar?1:0]}" width="20" height="15">`).join('')}</span>`:''}${t[2]?'':lgo(e)}</li>`).join('')}</ul></div>`).join('');requestAnimationFrame(fitLgo);
+const fitYf=()=>document.querySelectorAll('.yf').forEach(f=>{const v=f.firstChild;v.style.fontSize='10px';const h=f.clientHeight,w=f.clientWidth;if(h<130){f.classList.add('off');return}f.classList.remove('off');const fs=Math.min((h-16)/3.35,w*0.92,170);v.style.fontSize=fs+'px'});const fitLgo=()=>{};addEventListener('resize',()=>requestAnimationFrame(()=>{fitLgo();fitYf()}));
+const rec=()=>{const ar=L==='ar';$('tl2').innerHTML=T.map((t,i)=>`<div class="yr2${t[2]==1?' hl':''}${t[2]==2?' st':''}${!t[2]&&t[1].length<=2?' few':''}"><div class="y${t[2]==2?'':' ltr'}">${t[2]==2?(ar?'في الاستوديو':'In the studio'):t[0]}</div><div class="dot"></div><ul>${t[1].map(e=>`<li class="${e[4]?'nda':''}"><b>${esc(ar?e[1]:e[0])}${e[4]?(ar?' (سري)':' (NDA)'):''}${e[6]?`<em class="tg">${ar?'مشروع ناشئ':'Venture'}</em>`:''}</b><span class="ds">${esc(ar?e[3]:e[2])}</span>${e[5]?`<span class="fls">${e[5].map(c=>`<img src="img/flag/${c}.svg" alt="${FLN[c][ar?1:0]}" title="${FLN[c][ar?1:0]}" width="20" height="15">`).join('')}</span>`:''}${t[2]?'':lgo(e)}</li>`).join('')}</ul>${t[2]?'':`<div class="yf" style="--d:${i*.6}s" aria-hidden="true"><span class="yv ltr">${t[0]}</span></div>`}</div>`).join('');requestAnimationFrame(()=>{fitLgo();fitYf()});
 if(typeof svg==='function')$('sect').innerHTML=SE.map(x=>`<span>${svg(x[2])}${esc(ar?x[1]:x[0])}</span>`).join('')};
 $('lang').addEventListener('click',()=>{L=L==='en'?'ar':'en';const ar=L==='ar';document.documentElement.lang=L;document.documentElement.dir=ar?'rtl':'ltr';$('lang').textContent=ar?'English':'العربية';
 document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.textContent=ar&&AR[k]?AR[k]:EN[k]});document.querySelectorAll('[data-ph]').forEach(e=>{if(!e.dataset.en)e.dataset.en=e.placeholder;e.placeholder=ar?AR[e.dataset.ph]:e.dataset.en});rec()});
